@@ -1,0 +1,45 @@
+{
+ "patients_with_slide_and_calls": 135,
+ "labels": {
+  "EGFR_activating": {
+   "positive": 0,
+   "prevalence": 0.0
+  },
+  "KRAS_mut": {
+   "positive": 121,
+   "prevalence": 0.8963
+  },
+  "KRAS_G12C": {
+   "positive": 1,
+   "prevalence": 0.0074
+  },
+  "NRAS_mut": {
+   "positive": 0,
+   "prevalence": 0.0
+  },
+  "PIK3CA_mut": {
+   "positive": 2,
+   "prevalence": 0.0148
+  },
+  "SMAD4_mut": {
+   "positive": 23,
+   "prevalence": 0.1704
+  },
+  "STK11_mut": {
+   "positive": 3,
+   "prevalence": 0.0222
+  },
+  "KEAP1_mut": {
+   "positive": 0,
+   "prevalence": 0.0
+  },
+  "TP53_mut": {
+   "positive": 97,
+   "prevalence": 0.7185
+  },
+  "BRAF_V600E": {
+   "positive": 0,
+   "prevalence": 0.0
+  }
+ }
+}

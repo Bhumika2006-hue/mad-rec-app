@@ -1,0 +1,4458 @@
+[
+ {
+  "patient": "C3L-00001-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.239793486.650317008.1640917333326.2.0",
+  "size_mb": 244.729456,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00009-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.255393601.1655769614.1640932933441.2.0",
+  "size_mb": 195.933694,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00083-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.262566135.464599156.1640940105975.2.0",
+  "size_mb": 150.726468,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00263-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254836878.2077094443.1640932376718.2.0",
+  "size_mb": 61.489572,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00279-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.257003876.263479915.1640934543716.2.0",
+  "size_mb": 120.854418,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00368-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242573264.1832903277.1640920113104.2.0",
+  "size_mb": 95.259386,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00444-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.261306040.608950128.1640938845880.2.0",
+  "size_mb": 803.382376,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00510-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.237641146.570911277.1640915180986.2.0",
+  "size_mb": 164.127682,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00604-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254831390.861088138.1640932371230.2.0",
+  "size_mb": 77.371444,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00973-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.236549953.987791666.1640914089793.2.0",
+  "size_mb": 157.754666,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01682-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254374825.665011048.1640931914665.2.0",
+  "size_mb": 87.018376,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01683-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.236484944.1045994393.1640914024784.2.0",
+  "size_mb": 356.143924,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01889-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.244217201.130547853.1640921757041.2.0",
+  "size_mb": 154.133684,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01890-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.250148074.1786587584.1640927687914.2.0",
+  "size_mb": 126.023842,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02219-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.252091949.1932904562.1640929631789.2.0",
+  "size_mb": 67.388368,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02345-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.253495902.1935442358.1640931035742.2.0",
+  "size_mb": 138.447048,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02365-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.239667520.595665946.1640917207360.2.0",
+  "size_mb": 94.128258,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02513-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.252051561.222458153.1640929591401.2.0",
+  "size_mb": 507.355862,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02549-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.257558186.1283700361.1640935098026.2.0",
+  "size_mb": 201.27807,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02559-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.259134874.831006692.1640936674714.2.0",
+  "size_mb": 70.97056,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02560-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.258228218.675654985.1640935768058.2.0",
+  "size_mb": 108.876778,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02601-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.238794342.2088045834.1640916334182.2.0",
+  "size_mb": 94.215288,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02654-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.235874452.1553178684.1640913414292.2.0",
+  "size_mb": 221.48017,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02834-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254570426.2097440193.1640932110266.2.0",
+  "size_mb": 118.719782,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02954-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.244594463.1587705832.1640922134303.2.0",
+  "size_mb": 219.254426,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02957-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260163985.341747656.1640937703825.2.0",
+  "size_mb": 363.013768,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02961-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251657764.1892984495.1640929197604.2.0",
+  "size_mb": 52.620874,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02967-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.255446347.2024296070.1640932986187.2.0",
+  "size_mb": 80.996374,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03462-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.246983983.936012880.1640924523823.2.0",
+  "size_mb": 68.70106,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03463-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.237842748.1668331778.1640915382588.2.0",
+  "size_mb": 719.302572,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03642-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242119152.1088905451.1640919658992.2.0",
+  "size_mb": 734.961672,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03721-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.252739473.394871055.1640930279313.2.0",
+  "size_mb": 1368.979584,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03726-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.238452258.597218210.1640915992098.2.0",
+  "size_mb": 198.89721,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03969-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254640315.849914415.1640932180155.2.0",
+  "size_mb": 154.462236,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03976-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242615997.151549502.1640920155837.2.0",
+  "size_mb": 465.398744,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03985-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.243489278.2051214736.1640921029118.2.0",
+  "size_mb": 205.932568,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04033-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254735771.797520396.1640932275611.2.0",
+  "size_mb": 400.784762,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04365-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.258946492.1665530618.1640936486332.2.0",
+  "size_mb": 106.319968,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04757-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.256762763.1575613576.1640934302603.2.0",
+  "size_mb": 231.070964,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00167-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.259199182.1580997727.1640936739022.2.0",
+  "size_mb": 601.341976,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00169-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.259056874.1783689774.1640936596714.2.0",
+  "size_mb": 569.279222,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00175-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.253332502.1056981563.1640930872342.2.0",
+  "size_mb": 308.70052,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00203-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260097628.1114115998.1640937637468.2.0",
+  "size_mb": 136.694204,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00223-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.257818199.1496359833.1640935358039.2.0",
+  "size_mb": 282.539406,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00545-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.252174131.228867496.1640929713971.2.0",
+  "size_mb": 190.321634,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00546-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242815453.1317528021.1640920355293.2.0",
+  "size_mb": 554.88283,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00549-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.235841757.241678372.1640913381597.2.0",
+  "size_mb": 493.986952,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00550-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.261445853.1874902641.1640938985693.2.0",
+  "size_mb": 332.617932,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00552-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.239137759.38348340.1640916677599.2.0",
+  "size_mb": 342.79302,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00556-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260404981.1299525707.1640937944821.2.0",
+  "size_mb": 361.661012,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00559-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.238578975.1477967005.1640916118815.2.0",
+  "size_mb": 360.29997,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00560-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.261186534.808802183.1640938726374.2.0",
+  "size_mb": 579.241218,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00574-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242912084.192648359.1640920451924.2.0",
+  "size_mb": 389.576488,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00704-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.246311574.1196508351.1640923851414.2.0",
+  "size_mb": 459.291022,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00737-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.250157827.2066661069.1640927697667.2.0",
+  "size_mb": 93.966542,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00959-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.253467327.1640261415.1640931007167.2.0",
+  "size_mb": 296.346878,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01016-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251073894.618568950.1640928613734.2.0",
+  "size_mb": 778.22205,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01024-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.245405808.2119373999.1640922945648.2.0",
+  "size_mb": 464.541564,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01071-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.258708676.763847118.1640936248516.2.0",
+  "size_mb": 227.531892,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01405-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.256772765.646947995.1640934312605.2.0",
+  "size_mb": 280.803678,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01410-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.248387303.1069461994.1640925927143.2.0",
+  "size_mb": 355.812454,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01413-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.237708152.1442280458.1640915247992.2.0",
+  "size_mb": 311.472232,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01419-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254300261.1609630532.1640931840101.2.0",
+  "size_mb": 490.378644,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01488-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254070306.1939755259.1640931610146.2.0",
+  "size_mb": 567.565056,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01489-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.250754122.168048623.1640928293962.2.0",
+  "size_mb": 577.84995,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02067-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.238963036.1059012235.1640916502876.2.0",
+  "size_mb": 453.759698,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02088-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.250090813.1870861454.1640927630653.2.0",
+  "size_mb": 579.242114,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02141-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.256324819.676252174.1640933864659.2.0",
+  "size_mb": 605.795672,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02142-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.261025764.1092806300.1640938565604.2.0",
+  "size_mb": 722.389108,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02143-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.256043640.846806215.1640933583480.2.0",
+  "size_mb": 716.06597,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02144-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.262599814.891881182.1640940139654.2.0",
+  "size_mb": 513.61827,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02145-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.237171318.677720431.1640914711158.2.0",
+  "size_mb": 509.356454,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02146-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.249520016.447958556.1640927059856.2.0",
+  "size_mb": 493.63429,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02149-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242032380.539828778.1640919572220.2.0",
+  "size_mb": 633.636272,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02150-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.244973176.2029888036.1640922513016.2.0",
+  "size_mb": 740.16736,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02152-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.261553051.626883586.1640939092891.2.0",
+  "size_mb": 585.225046,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02155-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.239847575.968141406.1640917387415.2.0",
+  "size_mb": 573.843868,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02158-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.240610318.2097465151.1640918150158.2.0",
+  "size_mb": 663.812374,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02234-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.255827177.2129016832.1640933367017.2.0",
+  "size_mb": 682.69607,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02237-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251758109.1061786967.1640929297949.2.0",
+  "size_mb": 681.728148,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02242-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.262249139.1966086751.1640939788979.2.0",
+  "size_mb": 837.262204,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02379-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.241953840.1831499690.1640919493680.2.0",
+  "size_mb": 193.310026,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02380-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.241113877.1641983805.1640918653717.2.0",
+  "size_mb": 312.430582,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02421-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251300996.261132846.1640928840836.2.0",
+  "size_mb": 450.27365,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02424-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254704283.1179838880.1640932244123.2.0",
+  "size_mb": 301.013588,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02451-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.246603257.1159462541.1640924143097.2.0",
+  "size_mb": 131.152596,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02529-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.247092385.1691717969.1640924632225.2.0",
+  "size_mb": 125.730088,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02582-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.248510059.2088918347.1640926049899.2.0",
+  "size_mb": 108.550252,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02587-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254181358.248831761.1640931721198.2.0",
+  "size_mb": 323.628544,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02588-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.238901394.1384187343.1640916441234.2.0",
+  "size_mb": 316.32695,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02672-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.236207413.1965229739.1640913747253.2.0",
+  "size_mb": 243.43115,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02718-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.248613902.1312535890.1640926153742.2.0",
+  "size_mb": 386.608726,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02728-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.252331341.2096522140.1640929871181.2.0",
+  "size_mb": 239.46208,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02729-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.242760856.1620786323.1640920300696.2.0",
+  "size_mb": 310.3756,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02757-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.236029650.860050504.1640913569490.2.0",
+  "size_mb": 330.885396,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02758-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.245739711.2078536575.1640923279551.2.0",
+  "size_mb": 291.484074,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02764-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.243636641.2067287368.1640921176481.2.0",
+  "size_mb": 127.817584,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02828-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260455482.1466968048.1640937995322.2.0",
+  "size_mb": 1266.75869,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02919-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260872957.2128365045.1640938412797.2.0",
+  "size_mb": 657.40739,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02920-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.241602974.826799091.1640919142814.2.0",
+  "size_mb": 476.358354,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02922-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.243587631.1928740308.1640921127471.2.0",
+  "size_mb": 717.236468,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02928-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.255485360.729959528.1640933025200.2.0",
+  "size_mb": 298.007658,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02929-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.243971869.1099960146.1640921511709.2.0",
+  "size_mb": 106.5957,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02948-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.235696539.1854262645.1640913236379.2.0",
+  "size_mb": 236.590272,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02973-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.252201285.1255344139.1640929741125.2.0",
+  "size_mb": 169.4016,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03052-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260031685.262177840.1640937571525.2.0",
+  "size_mb": 174.389708,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03054-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.236404881.1986586567.1640913944721.2.0",
+  "size_mb": 92.46568,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03073-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.253734265.229133495.1640931274105.2.0",
+  "size_mb": 144.124026,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03080-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.246464251.223346676.1640924004091.2.0",
+  "size_mb": 173.783906,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03202-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251411609.116552943.1640928951449.2.0",
+  "size_mb": 144.482924,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03210-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.247005725.1458485999.1640924545565.2.0",
+  "size_mb": 81.898366,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03225-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.243835187.1893409128.1640921375027.2.0",
+  "size_mb": 222.68225,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03238-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.262687421.635653185.1640940227261.2.0",
+  "size_mb": 394.440562,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03764-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.247011671.1417533051.1640924551511.2.0",
+  "size_mb": 302.097636,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03890-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251111441.1512955272.1640928651281.2.0",
+  "size_mb": 514.746492,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03911-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.237276714.793097946.1640914816554.2.0",
+  "size_mb": 391.24152,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03921-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.262537984.1051083117.1640940077824.2.0",
+  "size_mb": 406.874256,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04157-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.251419492.479279230.1640928959332.2.0",
+  "size_mb": 693.895984,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04180-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.254579295.713991757.1640932119135.2.0",
+  "size_mb": 324.752952,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04382-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.260290410.704729783.1640937830250.2.0",
+  "size_mb": 91.04172,
+  "collection": "cptac_luad",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00017-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273552152.1183402791.1640951091992.2.0",
+  "size_mb": 252.975182,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00102-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.276520004.62000698.1640954059844.2.0",
+  "size_mb": 181.776626,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00277-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274471215.162875724.1640952011055.2.0",
+  "size_mb": 160.30058,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00589-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279206066.1354685036.1640956745906.2.0",
+  "size_mb": 176.520174,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00622-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275562694.1907540903.1640953102534.2.0",
+  "size_mb": 210.041882,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00625-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280594297.1524670852.1640958134137.2.0",
+  "size_mb": 136.962402,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00640-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280473906.1847771751.1640958013746.2.0",
+  "size_mb": 192.590296,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00819-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272324927.1256650352.1640949864767.2.0",
+  "size_mb": 144.34529,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00881-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275275629.255719657.1640952815469.2.0",
+  "size_mb": 89.902168,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00928-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277985802.1831878206.1640955525642.2.0",
+  "size_mb": 51.775388,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01031-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.276577529.719444261.1640954117369.2.0",
+  "size_mb": 601.839888,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01032-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277700814.1962208709.1640955240654.2.0",
+  "size_mb": 151.674688,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01036-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272034655.1458588705.1640949574495.2.0",
+  "size_mb": 474.591534,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01037-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277626972.1825061152.1640955166812.2.0",
+  "size_mb": 477.510672,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01051-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279218317.99472865.1640956758157.2.0",
+  "size_mb": 241.968776,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01052-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279587564.1057635762.1640957127404.2.0",
+  "size_mb": 560.090998,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01053-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273702016.1292301710.1640951241856.2.0",
+  "size_mb": 198.678206,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01054-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273812017.749674759.1640951351857.2.0",
+  "size_mb": 319.22977,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01124-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279739740.1138962192.1640957279580.2.0",
+  "size_mb": 155.812698,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01158-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279979084.1593643349.1640957518924.2.0",
+  "size_mb": 304.863732,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01160-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.271962178.1731868275.1640949502018.2.0",
+  "size_mb": 250.289928,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01328-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280638686.1341078786.1640958178526.2.0",
+  "size_mb": 67.726604,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01453-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272392709.1360793993.1640949932549.2.0",
+  "size_mb": 143.336548,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01598-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275458795.1131135979.1640952998635.2.0",
+  "size_mb": 64.067214,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01637-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275197822.403018012.1640952737662.2.0",
+  "size_mb": 116.9428,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01689-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274437897.22435843.1640951977737.2.0",
+  "size_mb": 382.148838,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01703-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275499522.1559003332.1640953039362.2.0",
+  "size_mb": 231.503104,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02112-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277356505.323804136.1640954896345.2.0",
+  "size_mb": 222.78118,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02115-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.278261288.1638301063.1640955801128.2.0",
+  "size_mb": 446.939986,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02116-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274211249.1204507786.1640951751089.2.0",
+  "size_mb": 198.836706,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02463-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280587980.1906865083.1640958127820.2.0",
+  "size_mb": 87.85175,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02606-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272443525.371537623.1640949983365.2.0",
+  "size_mb": 170.042136,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02610-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277295020.1644162739.1640954834860.2.0",
+  "size_mb": 148.720354,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02613-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.276154752.1886830677.1640953694592.2.0",
+  "size_mb": 373.414272,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02809-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280195779.939851103.1640957735619.2.0",
+  "size_mb": 102.644632,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02899-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279843878.1736397547.1640957383718.2.0",
+  "size_mb": 217.67041,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03123-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273215519.1870676676.1640950755359.2.0",
+  "size_mb": 137.895466,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03388-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277887105.528543397.1640955426945.2.0",
+  "size_mb": 263.537066,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03394-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273282421.182082231.1640950822261.2.0",
+  "size_mb": 77.383456,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03395-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273198555.1581089736.1640950738395.2.0",
+  "size_mb": 436.001136,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03743-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279433390.1718484647.1640956973230.2.0",
+  "size_mb": 118.318136,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04027-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273570084.1306102505.1640951109924.2.0",
+  "size_mb": 460.997678,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04072-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274777407.1849148609.1640952317247.2.0",
+  "size_mb": 54.620722,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04080-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.278060260.1467945513.1640955600100.2.0",
+  "size_mb": 139.742244,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04475-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274574272.1348301584.1640952114112.2.0",
+  "size_mb": 328.96753,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04479-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277995745.434280533.1640955535585.2.0",
+  "size_mb": 305.560532,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04495-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.276815325.1127497873.1640954355165.2.0",
+  "size_mb": 31.729482,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00198-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274661333.1174444002.1640952201173.2.0",
+  "size_mb": 149.827698,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00249-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280119683.915611528.1640957659523.2.0",
+  "size_mb": 70.126696,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00436-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273666667.337468333.1640951206507.2.0",
+  "size_mb": 137.175908,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00512-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274482864.463701404.1640952022704.2.0",
+  "size_mb": 80.91741,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00513-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280158778.898255131.1640957698618.2.0",
+  "size_mb": 109.64496,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00514-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277582222.183127245.1640955122062.2.0",
+  "size_mb": 94.922388,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00517-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274802783.2099621367.1640952342623.2.0",
+  "size_mb": 100.380522,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00518-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277188592.1141754614.1640954728432.2.0",
+  "size_mb": 102.65819,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00957-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272074227.1722426353.1640949614067.2.0",
+  "size_mb": 132.302752,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01011-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.276561708.1904551714.1640954101548.2.0",
+  "size_mb": 176.979262,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01719-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275902491.1402793296.1640953442331.2.0",
+  "size_mb": 155.270512,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01997-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277130454.1231780326.1640954670294.2.0",
+  "size_mb": 148.256732,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01998-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273952945.178040159.1640951492785.2.0",
+  "size_mb": 165.577984,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02010-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274411136.2100929356.1640951950976.2.0",
+  "size_mb": 144.443818,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02295-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274259914.698757075.1640951799754.2.0",
+  "size_mb": 281.020192,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02585-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272148103.2087248834.1640949687943.2.0",
+  "size_mb": 214.262282,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02589-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277843657.771923655.1640955383497.2.0",
+  "size_mb": 187.803942,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02768-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.276918110.1086483451.1640954457950.2.0",
+  "size_mb": 116.466922,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02944-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279648132.1369124467.1640957187972.2.0",
+  "size_mb": 113.691938,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03039-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.273288504.106801669.1640950828344.2.0",
+  "size_mb": 128.731504,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03069-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272797598.1479572055.1640950337438.2.0",
+  "size_mb": 110.791074,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03086-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272089724.291168135.1640949629564.2.0",
+  "size_mb": 41.81293,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03173-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277666775.1712653932.1640955206615.2.0",
+  "size_mb": 130.808232,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03211-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.272706440.1896937409.1640950246280.2.0",
+  "size_mb": 85.391288,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03440-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.280655511.262688488.1640958195351.2.0",
+  "size_mb": 403.82719,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03670-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.275593053.1265563259.1640953132893.2.0",
+  "size_mb": 159.307994,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03780-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279283907.37717845.1640956823747.2.0",
+  "size_mb": 206.0655,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03840-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.274810991.1000109671.1640952350831.2.0",
+  "size_mb": 128.842494,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03884-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.278468934.1485108634.1640956008774.2.0",
+  "size_mb": 101.288488,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04119-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.277346346.1729567365.1640954886186.2.0",
+  "size_mb": 119.019348,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04283-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.279700885.1378244460.1640957240725.2.0",
+  "size_mb": 569.938596,
+  "collection": "cptac_pda",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00006-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291155636.1547985917.1640968695476.2.0",
+  "size_mb": 174.844742,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00361-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289449147.414387181.1640966988987.2.0",
+  "size_mb": 116.023532,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00586-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293652124.1316078110.1640971191964.2.0",
+  "size_mb": 163.40742,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00601-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296963640.1294022074.1640974503480.2.0",
+  "size_mb": 143.47282,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00932-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298213588.1846810150.1640975753428.2.0",
+  "size_mb": 79.697428,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01277-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295503544.419278314.1640973043384.2.0",
+  "size_mb": 225.839042,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01282-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295037949.1672098158.1640972577789.2.0",
+  "size_mb": 171.437288,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01304-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296816965.699636848.1640974356805.2.0",
+  "size_mb": 123.432636,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01307-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295155470.1835770743.1640972695310.2.0",
+  "size_mb": 107.125362,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01311-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293713040.958940953.1640971252880.2.0",
+  "size_mb": 202.80638,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01631-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289117573.380410199.1640966657413.2.0",
+  "size_mb": 113.891882,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01633-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287447513.1349917365.1640964987353.2.0",
+  "size_mb": 150.756486,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01639-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289008147.903291472.1640966547987.2.0",
+  "size_mb": 72.700676,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01664-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295162948.1727123983.1640972702788.2.0",
+  "size_mb": 162.82591,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01864-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290180081.1089794189.1640967719921.2.0",
+  "size_mb": 67.47227,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01967-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286301987.236394156.1640963841827.2.0",
+  "size_mb": 221.898008,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02121-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288776325.2122865515.1640966316165.2.0",
+  "size_mb": 306.811476,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02216-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289483069.469501757.1640967022909.2.0",
+  "size_mb": 122.394774,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02347-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296544638.2140000194.1640974084478.2.0",
+  "size_mb": 73.633218,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02353-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291592984.1412226008.1640969132824.2.0",
+  "size_mb": 57.40347,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02357-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291257296.1035561967.1640968797136.2.0",
+  "size_mb": 123.377948,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02408-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293113826.1770817537.1640970653666.2.0",
+  "size_mb": 117.575078,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02409-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286771801.556895160.1640964311641.2.0",
+  "size_mb": 172.609046,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02412-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289363887.1272488746.1640966903727.2.0",
+  "size_mb": 171.224984,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02468-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296627545.147550773.1640974167385.2.0",
+  "size_mb": 90.258,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02557-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290369354.1625272419.1640967909194.2.0",
+  "size_mb": 133.905282,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02602-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.297058167.1764024630.1640974598007.2.0",
+  "size_mb": 233.34666,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03264-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295618127.274376350.1640973157967.2.0",
+  "size_mb": 72.792992,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00333-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286172847.1268270475.1640963712687.2.0",
+  "size_mb": 179.494186,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00383-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290989843.1407949638.1640968529683.2.0",
+  "size_mb": 214.70074,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00520-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287697648.726095077.1640965237488.2.0",
+  "size_mb": 440.869656,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00858-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294151079.366411640.1640971690919.2.0",
+  "size_mb": 256.453488,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00859-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287950880.1723179244.1640965490720.2.0",
+  "size_mb": 188.181918,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00866-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286367913.555104644.1640963907753.2.0",
+  "size_mb": 165.822468,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00872-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298015796.1283212302.1640975555636.2.0",
+  "size_mb": 252.221356,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01003-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289518809.875409106.1640967058649.2.0",
+  "size_mb": 89.885446,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01079-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298306199.965059347.1640975846039.2.0",
+  "size_mb": 416.610208,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01346-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290376565.1662675495.1640967916405.2.0",
+  "size_mb": 130.270418,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01525-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289646103.796746247.1640967185943.2.0",
+  "size_mb": 227.351486,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01526-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293895840.1406644301.1640971435680.2.0",
+  "size_mb": 257.374632,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01529-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287983059.1561629211.1640965522899.2.0",
+  "size_mb": 238.585672,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01761-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287996946.1169327042.1640965536786.2.0",
+  "size_mb": 148.242568,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01765-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293395572.1971446032.1640970935412.2.0",
+  "size_mb": 114.431192,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01830-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296222825.1938296030.1640973762665.2.0",
+  "size_mb": 193.604396,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01847-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286395194.359472906.1640963935034.2.0",
+  "size_mb": 173.192014,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01848-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286896496.1994320846.1640964436336.2.0",
+  "size_mb": 139.82573,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01874-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288383524.895352795.1640965923364.2.0",
+  "size_mb": 339.026396,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01875-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293447042.119768268.1640970986882.2.0",
+  "size_mb": 200.365712,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01876-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296531601.1447011049.1640974071441.2.0",
+  "size_mb": 175.56303,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01880-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288856826.1293923116.1640966396666.2.0",
+  "size_mb": 123.841138,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02249-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296511856.1514106369.1640974051696.2.0",
+  "size_mb": 215.052872,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02253-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291490630.429425220.1640969030470.2.0",
+  "size_mb": 306.98099,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02436-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289973745.1983879346.1640967513585.2.0",
+  "size_mb": 268.88536,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02947-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286254645.753898346.1640963794485.2.0",
+  "size_mb": 177.313902,
+  "collection": "cptac_ucec",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00006-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288694722.760207494.1640966234562.2.0",
+  "size_mb": 193.84796,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00090-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286482803.1254055011.1640964022643.2.0",
+  "size_mb": 121.984824,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00137-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289756999.80442250.1640967296839.2.0",
+  "size_mb": 207.658578,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00139-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293351711.95000986.1640970891551.2.0",
+  "size_mb": 143.506848,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00145-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289704020.559758979.1640967243860.2.0",
+  "size_mb": 159.005858,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00161-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289234783.1819113966.1640966774623.2.0",
+  "size_mb": 237.741282,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00356-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298057436.1409262471.1640975597276.2.0",
+  "size_mb": 76.978268,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00361-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294262590.2034303951.1640971802430.2.0",
+  "size_mb": 122.09023,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00362-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287855394.1355423207.1640965395234.2.0",
+  "size_mb": 401.809748,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00413-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286803380.1177733180.1640964343220.2.0",
+  "size_mb": 131.316344,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00449-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296970566.1935571268.1640974510406.2.0",
+  "size_mb": 136.197736,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00586-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287679213.1127624610.1640965219053.2.0",
+  "size_mb": 124.638264,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00601-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296252604.1670810619.1640973792444.2.0",
+  "size_mb": 198.073648,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00605-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294333278.1267614727.1640971873118.2.0",
+  "size_mb": 191.247354,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00780-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292746688.957170800.1640970286528.2.0",
+  "size_mb": 64.691504,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00781-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287206940.2027779352.1640964746780.2.0",
+  "size_mb": 127.834426,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00898-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289689563.116428948.1640967229403.2.0",
+  "size_mb": 77.343556,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00905-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295355311.380275510.1640972895151.2.0",
+  "size_mb": 109.435078,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00918-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293835492.758155984.1640971375332.2.0",
+  "size_mb": 93.82299,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00946-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288924122.416258241.1640966463962.2.0",
+  "size_mb": 110.244914,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00947-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296505645.111836987.1640974045485.2.0",
+  "size_mb": 86.136134,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00963-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293025682.1656906287.1640970565522.2.0",
+  "size_mb": 45.746002,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01248-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288655601.700021158.1640966195441.2.0",
+  "size_mb": 60.340268,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01256-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298428769.703073819.1640975968609.2.0",
+  "size_mb": 95.44239,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01257-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292326129.1307910863.1640969865969.2.0",
+  "size_mb": 110.952714,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01275-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289061866.121541992.1640966601706.2.0",
+  "size_mb": 83.564954,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01277-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294433284.1441372482.1640971973124.2.0",
+  "size_mb": 150.224778,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01307-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287200612.221520843.1640964740452.2.0",
+  "size_mb": 96.849556,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01355-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.297722373.1017559727.1640975262213.2.0",
+  "size_mb": 89.357522,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01599-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286163354.1608039082.1640963703194.2.0",
+  "size_mb": 51.938744,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01639-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298298911.1543927174.1640975838751.2.0",
+  "size_mb": 108.437158,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01672-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290212782.1339218381.1640967752622.2.0",
+  "size_mb": 89.709424,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01732-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290272676.2067507835.1640967812516.2.0",
+  "size_mb": 145.199196,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01967-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293544564.789925315.1640971084404.2.0",
+  "size_mb": 118.174134,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02119-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294036511.1363652253.1640971576351.2.0",
+  "size_mb": 590.084456,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02216-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286239998.1393520275.1640963779838.2.0",
+  "size_mb": 159.989742,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02347-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294105043.671636392.1640971644883.2.0",
+  "size_mb": 83.027046,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02354-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289306740.2141667946.1640966846580.2.0",
+  "size_mb": 83.350758,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02392-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291212689.623354787.1640968752529.2.0",
+  "size_mb": 522.551072,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02409-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.295054260.1097562197.1640972594100.2.0",
+  "size_mb": 279.07442,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02555-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286168333.394785009.1640963708173.2.0",
+  "size_mb": 37.194762,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02557-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292148883.890663925.1640969688723.2.0",
+  "size_mb": 93.797982,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02602-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287023305.84639302.1640964563145.2.0",
+  "size_mb": 213.342622,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02744-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286638496.1464145871.1640964178336.2.0",
+  "size_mb": 108.97283,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02746-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293760002.404409713.1640971299842.2.0",
+  "size_mb": 67.337392,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02747-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298451950.1986630662.1640975991790.2.0",
+  "size_mb": 167.100928,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02953-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290959590.243555948.1640968499430.2.0",
+  "size_mb": 128.364524,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02990-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291400473.1935576848.1640968940313.2.0",
+  "size_mb": 179.951468,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03264-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287173587.90998419.1640964713427.2.0",
+  "size_mb": 90.842446,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00151-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288944305.526212323.1640966484145.2.0",
+  "size_mb": 210.440926,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00155-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287035080.2084058359.1640964574920.2.0",
+  "size_mb": 268.854564,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00200-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296439346.1211226324.1640973979186.2.0",
+  "size_mb": 311.017608,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00323-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289131352.7640229.1640966671192.2.0",
+  "size_mb": 208.762464,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00324-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288011834.2071481181.1640965551674.2.0",
+  "size_mb": 206.2056,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00328-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.297583730.1699599352.1640975123570.2.0",
+  "size_mb": 258.09784,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00377-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298353635.1444565688.1640975893475.2.0",
+  "size_mb": 413.094482,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00386-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292676904.267630107.1640970216744.2.0",
+  "size_mb": 161.27362,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00729-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287375942.397594707.1640964915782.2.0",
+  "size_mb": 238.394976,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00732-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.298247246.974343934.1640975787086.2.0",
+  "size_mb": 164.14768,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00755-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292246032.1781762003.1640969785872.2.0",
+  "size_mb": 119.643256,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00848-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292338818.1998994589.1640969878658.2.0",
+  "size_mb": 295.044464,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00858-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294873110.1165530633.1640972412950.2.0",
+  "size_mb": 328.279314,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00860-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.289861076.555241786.1640967400916.2.0",
+  "size_mb": 206.79003,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00866-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291792631.1392519578.1640969332471.2.0",
+  "size_mb": 324.865004,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00872-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294806122.1236599509.1640972345962.2.0",
+  "size_mb": 184.03514,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00880-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293620721.1856632918.1640971160561.2.0",
+  "size_mb": 136.718412,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01003-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296232850.128801245.1640973772690.2.0",
+  "size_mb": 116.649686,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01007-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290608347.1912410746.1640968148187.2.0",
+  "size_mb": 121.658024,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01172-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294645618.1970714753.1640972185458.2.0",
+  "size_mb": 158.963534,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01211-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291897177.1737204214.1640969437017.2.0",
+  "size_mb": 443.02545,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01341-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.294456202.535280020.1640971996042.2.0",
+  "size_mb": 197.189348,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01344-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.290706715.1248388517.1640968246555.2.0",
+  "size_mb": 178.82829,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01346-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287967655.936895760.1640965507495.2.0",
+  "size_mb": 123.251562,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01510-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287818307.1137413424.1640965358147.2.0",
+  "size_mb": 414.138708,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01521-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.297421256.279913069.1640974961096.2.0",
+  "size_mb": 196.016154,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01525-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293806210.1818309988.1640971346050.2.0",
+  "size_mb": 197.149198,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01764-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292303183.708191802.1640969843023.2.0",
+  "size_mb": 117.643018,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01765-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296903602.130780266.1640974443442.2.0",
+  "size_mb": 215.44784,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01802-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296555186.1144999916.1640974095026.2.0",
+  "size_mb": 226.788436,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01847-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.286948089.1297982861.1640964487929.2.0",
+  "size_mb": 157.506938,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01871-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292092383.1827147680.1640969632223.2.0",
+  "size_mb": 49.163888,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01873-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287215622.836152539.1640964755462.2.0",
+  "size_mb": 127.93783,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01874-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291002117.1235520587.1640968541957.2.0",
+  "size_mb": 194.513958,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01875-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293635575.1358312577.1640971175415.2.0",
+  "size_mb": 140.817552,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01878-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296979751.764266440.1640974519591.2.0",
+  "size_mb": 316.0286,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01880-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287889311.1486674124.1640965429151.2.0",
+  "size_mb": 132.92321,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02027-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292799765.493497970.1640970339605.2.0",
+  "size_mb": 254.883238,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02061-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292223953.253351360.1640969763793.2.0",
+  "size_mb": 315.784298,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02249-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288362444.267616522.1640965902284.2.0",
+  "size_mb": 249.328502,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02271-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.287576388.988402317.1640965116228.2.0",
+  "size_mb": 209.797408,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02337-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288971385.1615400261.1640966511225.2.0",
+  "size_mb": 207.817804,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02372-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296390803.649127215.1640973930643.2.0",
+  "size_mb": 630.491666,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02437-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296948429.291773390.1640974488269.2.0",
+  "size_mb": 105.420766,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02635-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.297367500.82389362.1640974907340.2.0",
+  "size_mb": 226.442528,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02637-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.288726939.1815000840.1640966266779.2.0",
+  "size_mb": 266.042584,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02678-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.291069556.1354208983.1640968609396.2.0",
+  "size_mb": 285.27036,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02947-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.292349882.1571277564.1640969889722.2.0",
+  "size_mb": 197.38091,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02972-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.297357272.140767431.1640974897112.2.0",
+  "size_mb": 133.02492,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02978-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.293424117.1085962729.1640970963957.2.0",
+  "size_mb": 213.720144,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03767-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.296373880.1897541401.1640973913720.2.0",
+  "size_mb": 325.83212,
+  "collection": "cptac_ucec",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00081-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.208290886.1784869798.1640885830726.2.0",
+  "size_mb": 119.560088,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00415-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.231650057.1013547086.1640909189897.2.0",
+  "size_mb": 187.61886,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00445-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209519481.868779571.1640887059321.2.0",
+  "size_mb": 956.697636,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00568-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.225001402.1025089855.1640902541242.2.0",
+  "size_mb": 132.379496,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00603-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.222946905.1013430349.1640900486745.2.0",
+  "size_mb": 142.84002,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00904-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230753386.922315143.1640908293226.2.0",
+  "size_mb": 178.999364,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00923-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212314581.2057852965.1640889854421.2.0",
+  "size_mb": 91.240064,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00927-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209475205.1557726776.1640887015045.2.0",
+  "size_mb": 151.155482,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00993-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234908344.535085389.1640912448184.2.0",
+  "size_mb": 200.368502,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01000-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223775750.387425418.1640901315590.2.0",
+  "size_mb": 941.534528,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01285-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233168696.2128078120.1640910708536.2.0",
+  "size_mb": 175.236282,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01455-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230374313.1358790921.1640907914153.2.0",
+  "size_mb": 152.305454,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01606-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212836213.1813197648.1640890376053.2.0",
+  "size_mb": 264.872084,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01663-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234813225.408656901.1640912353065.2.0",
+  "size_mb": 88.709492,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-01884-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224971257.1639530745.1640902511097.2.0",
+  "size_mb": 153.006246,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02127-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220316657.1818431659.1640897856497.2.0",
+  "size_mb": 247.734376,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02130-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229669953.738535813.1640907209793.2.0",
+  "size_mb": 614.54264,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02163-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230394812.759335106.1640907934652.2.0",
+  "size_mb": 549.838682,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02164-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228677297.777733350.1640906217137.2.0",
+  "size_mb": 176.834652,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02168-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214522870.1679152247.1640892062710.2.0",
+  "size_mb": 420.470724,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02349-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224366393.588863441.1640901906233.2.0",
+  "size_mb": 392.947738,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02358-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230577877.745190688.1640908117717.2.0",
+  "size_mb": 200.239648,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02546-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.218313368.1521841353.1640895853208.2.0",
+  "size_mb": 74.113428,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02552-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223835072.2058406803.1640901374912.2.0",
+  "size_mb": 77.814116,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02619-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227701193.1804953034.1640905241033.2.0",
+  "size_mb": 487.079558,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02625-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.219180419.1374050559.1640896720259.2.0",
+  "size_mb": 366.607078,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02627-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230321066.789031513.1640907860906.2.0",
+  "size_mb": 526.904614,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02629-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220145392.1714792637.1640897685232.2.0",
+  "size_mb": 221.804118,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02648-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.217194660.1802321447.1640894734500.2.0",
+  "size_mb": 200.66626,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02649-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220014903.1803444319.1640897554743.2.0",
+  "size_mb": 356.621838,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02650-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227041531.1924737787.1640904581371.2.0",
+  "size_mb": 366.002572,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02660-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.218135283.163198699.1640895675123.2.0",
+  "size_mb": 454.02953,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02665-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209148349.1601714274.1640886688189.2.0",
+  "size_mb": 172.554396,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02669-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232320513.1759389369.1640909860353.2.0",
+  "size_mb": 337.494162,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02891-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221895429.941702783.1640899435269.2.0",
+  "size_mb": 74.807932,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02951-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223503442.1098833310.1640901043282.2.0",
+  "size_mb": 147.270362,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02963-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228856633.1582670697.1640906396473.2.0",
+  "size_mb": 183.335438,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02964-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210623872.1947777349.1640888163712.2.0",
+  "size_mb": 92.970292,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02968-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226223059.1295126202.1640903762899.2.0",
+  "size_mb": 342.368566,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-02969-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220309878.1042302456.1640897849718.2.0",
+  "size_mb": 117.736244,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03272-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212101676.1576033983.1640889641516.2.0",
+  "size_mb": 108.79871,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03961-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221324877.307740334.1640898864717.2.0",
+  "size_mb": 269.36318,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03962-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.219580596.1985788465.1640897120436.2.0",
+  "size_mb": 484.36472,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03963-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212719068.458364400.1640890258908.2.0",
+  "size_mb": 377.026116,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-03965-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.231458653.242214155.1640908998493.2.0",
+  "size_mb": 406.071876,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04013-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.208408300.1484467977.1640885948140.2.0",
+  "size_mb": 345.955974,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04014-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220815943.522169959.1640898355783.2.0",
+  "size_mb": 283.505424,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04071-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232164428.1674075906.1640909704268.2.0",
+  "size_mb": 56.132456,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-04391-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228672110.1408229050.1640906211950.2.0",
+  "size_mb": 56.823768,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00221-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.211298475.2092240086.1640888838315.2.0",
+  "size_mb": 60.049274,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00497-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.225719733.1582417422.1640903259573.2.0",
+  "size_mb": 143.157772,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-00555-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232988536.1088744103.1640910528376.2.0",
+  "size_mb": 332.583378,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01017-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.231484954.599246494.1640909024794.2.0",
+  "size_mb": 392.318278,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01020-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234997963.99202381.1640912537803.2.0",
+  "size_mb": 704.334198,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01025-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215001898.573761673.1640892541738.2.0",
+  "size_mb": 413.841382,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01028-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.231614903.2030450364.1640909154743.2.0",
+  "size_mb": 485.308524,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01194-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212475858.1708601274.1640890015698.2.0",
+  "size_mb": 173.809976,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01411-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229787090.43536564.1640907326930.2.0",
+  "size_mb": 384.8646,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01846-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220166689.828470327.1640897706529.2.0",
+  "size_mb": 80.824268,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01892-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232841536.2136102616.1640910381376.2.0",
+  "size_mb": 275.377424,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-01893-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232425628.1721651756.1640909965468.2.0",
+  "size_mb": 288.63907,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02252-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.211222502.652848977.1640888762342.2.0",
+  "size_mb": 341.331736,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02285-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226636704.1489937617.1640904176544.2.0",
+  "size_mb": 87.856086,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02288-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233998505.642949049.1640911538345.2.0",
+  "size_mb": 160.213812,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02289-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230055775.813152121.1640907595615.2.0",
+  "size_mb": 262.465286,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02300-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233182977.1007103139.1640910722817.2.0",
+  "size_mb": 146.980966,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02339-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.217694832.2036395742.1640895234672.2.0",
+  "size_mb": 279.6927,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02374-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209081705.940168118.1640886621545.2.0",
+  "size_mb": 296.415108,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02375-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226744356.349557812.1640904284196.2.0",
+  "size_mb": 293.47191,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02425-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.218967135.1265815462.1640896506975.2.0",
+  "size_mb": 499.87196,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02426-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.216408844.2126333637.1640893948684.2.0",
+  "size_mb": 166.11306,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02434-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232183886.939038420.1640909723726.2.0",
+  "size_mb": 176.648732,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02435-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234959484.1755205238.1640912499324.2.0",
+  "size_mb": 248.089928,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02494-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212661876.1464360329.1640890201716.2.0",
+  "size_mb": 395.809688,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02523-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224311502.636389050.1640901851342.2.0",
+  "size_mb": 77.796482,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02575-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220842738.664696879.1640898382578.2.0",
+  "size_mb": 258.339172,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-02675-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220123753.298033772.1640897663593.2.0",
+  "size_mb": 192.898148,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03051-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214458858.1999203539.1640891998698.2.0",
+  "size_mb": 123.363178,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03076-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227432898.1244970365.1640904972738.2.0",
+  "size_mb": 260.591968,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03092-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214942015.1295390294.1640892481855.2.0",
+  "size_mb": 552.54801,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03093-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226354525.1101567866.1640903894365.2.0",
+  "size_mb": 150.137876,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03204-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228064606.960301780.1640905604446.2.0",
+  "size_mb": 85.242376,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03424-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234979555.783468542.1640912519395.2.0",
+  "size_mb": 111.235178,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03425-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212205847.842095227.1640889745687.2.0",
+  "size_mb": 284.300954,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03441-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.219481974.1504956961.1640897021814.2.0",
+  "size_mb": 104.337738,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03486-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233778227.1566418006.1640911318067.2.0",
+  "size_mb": 90.732328,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03848-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233789520.231507562.1640911329360.2.0",
+  "size_mb": 119.811322,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03851-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232097026.1646307066.1640909636866.2.0",
+  "size_mb": 101.693246,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03875-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221379976.287260506.1640898919816.2.0",
+  "size_mb": 211.88826,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03877-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233401959.333935670.1640910941799.2.0",
+  "size_mb": 120.683206,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03880-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228071196.1617602856.1640905611036.2.0",
+  "size_mb": 102.047908,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03882-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234853749.1030651230.1640912393589.2.0",
+  "size_mb": 85.864336,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-03886-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.216559851.2130160424.1640894099691.2.0",
+  "size_mb": 885.639264,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04124-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227491552.397267401.1640905031392.2.0",
+  "size_mb": 208.245144,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04127-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.220476327.500706528.1640898016167.2.0",
+  "size_mb": 119.488944,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04155-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210549041.70225667.1640888088881.2.0",
+  "size_mb": 176.230538,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3N-04162-NORMAL",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210936399.64803390.1640888476239.2.0",
+  "size_mb": 391.408196,
+  "collection": "cptac_lscc",
+  "tissue": "Solid Tissue Normal",
+  "label": "normal"
+ },
+ {
+  "patient": "C3L-00081-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.219702714.188810011.1640897242554.2.0",
+  "size_mb": 193.91403,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00415-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.213356922.630879585.1640890896762.2.0",
+  "size_mb": 392.991146,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00445-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232103969.2083180376.1640909643809.2.0",
+  "size_mb": 1466.604156,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00568-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215701917.481707508.1640893241757.2.0",
+  "size_mb": 132.70933,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00603-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227058412.1045153982.1640904598252.2.0",
+  "size_mb": 109.560872,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00904-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230552596.403648845.1640908092436.2.0",
+  "size_mb": 358.093192,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00923-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.231639236.2137952303.1640909179076.2.0",
+  "size_mb": 204.518882,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00927-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226465683.1328307468.1640904005523.2.0",
+  "size_mb": 118.426244,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00965-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.217222191.146280326.1640894762031.2.0",
+  "size_mb": 74.751592,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-00993-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224892705.922385466.1640902432545.2.0",
+  "size_mb": 223.442828,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01000-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209729460.1653324678.1640887269300.2.0",
+  "size_mb": 209.654638,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01285-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.222141927.1349425511.1640899681767.2.0",
+  "size_mb": 114.553112,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01455-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214056719.1186506388.1640891596559.2.0",
+  "size_mb": 65.977458,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01606-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210784997.2031883615.1640888324837.2.0",
+  "size_mb": 150.935148,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01663-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.216599589.256854440.1640894139429.2.0",
+  "size_mb": 101.278768,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01838-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234712357.1787111745.1640912252197.2.0",
+  "size_mb": 109.689672,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-01884-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224406420.506968107.1640901946260.2.0",
+  "size_mb": 89.635332,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02127-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.211085131.173421222.1640888624971.2.0",
+  "size_mb": 539.858396,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02130-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210492579.1249788731.1640888032419.2.0",
+  "size_mb": 1156.116116,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02163-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210143088.194205617.1640887682928.2.0",
+  "size_mb": 437.237792,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02164-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215902573.783249105.1640893442413.2.0",
+  "size_mb": 321.806532,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02168-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.222647606.80222321.1640900187446.2.0",
+  "size_mb": 958.072388,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02170-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223571778.477296523.1640901111618.2.0",
+  "size_mb": 1155.589096,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02349-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230366638.1183239971.1640907906478.2.0",
+  "size_mb": 163.69684,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02358-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212032285.1090814628.1640889572125.2.0",
+  "size_mb": 167.390628,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02546-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229407812.665350294.1640906947652.2.0",
+  "size_mb": 87.455196,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02552-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221692780.1002639916.1640899232620.2.0",
+  "size_mb": 103.869092,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02619-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.208554595.1044578822.1640886094435.2.0",
+  "size_mb": 541.78094,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02625-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210716378.2033824000.1640888256218.2.0",
+  "size_mb": 211.40139,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02627-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210705113.1261907585.1640888244953.2.0",
+  "size_mb": 161.513424,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02629-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230764313.1250221339.1640908304153.2.0",
+  "size_mb": 494.799088,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02646-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.218548593.16688521.1640896088433.2.0",
+  "size_mb": 185.32717,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02648-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230695903.524808092.1640908235743.2.0",
+  "size_mb": 436.201632,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02649-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233621071.78301538.1640911160911.2.0",
+  "size_mb": 515.05164,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02650-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224660866.83583337.1640902200706.2.0",
+  "size_mb": 416.232242,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02660-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214420166.883682530.1640891960006.2.0",
+  "size_mb": 813.837576,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02665-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.216247808.977850510.1640893787648.2.0",
+  "size_mb": 220.788974,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02669-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224760135.201367937.1640902299975.2.0",
+  "size_mb": 355.10113,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02891-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223925831.1028158554.1640901465671.2.0",
+  "size_mb": 45.549522,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02951-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223825733.153675397.1640901365573.2.0",
+  "size_mb": 214.568368,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02963-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210977879.677173919.1640888517719.2.0",
+  "size_mb": 79.547896,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02964-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232047719.1942225802.1640909587559.2.0",
+  "size_mb": 167.24087,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02968-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226065362.833058019.1640903605202.2.0",
+  "size_mb": 136.510514,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-02969-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.208310867.930748930.1640885850707.2.0",
+  "size_mb": 87.303674,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03272-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229984140.42040036.1640907523980.2.0",
+  "size_mb": 76.359708,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03678-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.225843069.982198393.1640903382909.2.0",
+  "size_mb": 60.684006,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03961-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209422550.397827803.1640886962390.2.0",
+  "size_mb": 320.398026,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03962-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.212892451.1356534027.1640890432291.2.0",
+  "size_mb": 312.167364,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03963-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232253690.1099035590.1640909793530.2.0",
+  "size_mb": 487.785416,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-03965-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226934686.454363442.1640904474526.2.0",
+  "size_mb": 477.05236,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-04013-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.213328369.999274810.1640890868209.2.0",
+  "size_mb": 582.31288,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-04014-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.209163848.324410267.1640886703688.2.0",
+  "size_mb": 568.2988,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-04071-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.217806231.656718531.1640895346071.2.0",
+  "size_mb": 55.361968,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3L-04391-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214039012.1881183985.1640891578852.2.0",
+  "size_mb": 45.16701,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00211-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.217510476.1387460819.1640895050316.2.0",
+  "size_mb": 95.434816,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00221-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.231547401.1585544634.1640909087241.2.0",
+  "size_mb": 195.48538,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00247-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223287002.432109879.1640900826842.2.0",
+  "size_mb": 156.413402,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00497-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223759786.1049780970.1640901299626.2.0",
+  "size_mb": 158.319554,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-00555-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234718894.2126732241.1640912258734.2.0",
+  "size_mb": 614.25463,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01017-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230457346.510539997.1640907997186.2.0",
+  "size_mb": 441.068474,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01020-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234404846.1539208605.1640911944686.2.0",
+  "size_mb": 913.918394,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01025-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224136355.2059591716.1640901676195.2.0",
+  "size_mb": 781.256848,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01028-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.222775774.2000438373.1640900315614.2.0",
+  "size_mb": 989.202662,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01194-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.216975773.97764947.1640894515613.2.0",
+  "size_mb": 168.40119,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01411-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214914053.791512701.1640892453893.2.0",
+  "size_mb": 635.718986,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01846-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234473079.596917154.1640912012919.2.0",
+  "size_mb": 138.577822,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01892-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.234837166.1480722957.1640912377006.2.0",
+  "size_mb": 205.373434,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-01893-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227972517.835682092.1640905512357.2.0",
+  "size_mb": 210.584018,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02252-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224521700.1737234095.1640902061540.2.0",
+  "size_mb": 320.1468,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02283-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230149908.32572663.1640907689748.2.0",
+  "size_mb": 49.7567,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02284-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233096424.1834269742.1640910636264.2.0",
+  "size_mb": 259.791612,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02285-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.216634711.509488654.1640894174551.2.0",
+  "size_mb": 245.475114,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02288-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224833851.111404150.1640902373691.2.0",
+  "size_mb": 212.643708,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02289-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214791729.1065005396.1640892331569.2.0",
+  "size_mb": 250.136544,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02300-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221831412.1849309728.1640899371252.2.0",
+  "size_mb": 184.280552,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02339-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233594402.744357811.1640911134242.2.0",
+  "size_mb": 400.01076,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02374-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228476799.1006820159.1640906016639.2.0",
+  "size_mb": 505.38304,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02375-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229102226.1882440177.1640906642066.2.0",
+  "size_mb": 228.751816,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02425-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229174055.1877392478.1640906713895.2.0",
+  "size_mb": 312.485232,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02426-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221887215.616151023.1640899427055.2.0",
+  "size_mb": 177.460794,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02434-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.213430824.2004242466.1640890970664.2.0",
+  "size_mb": 374.271208,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02435-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230835085.2130577162.1640908374925.2.0",
+  "size_mb": 109.8423,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02494-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215094480.763517491.1640892634320.2.0",
+  "size_mb": 311.28283,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02523-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215825225.631433053.1640893365065.2.0",
+  "size_mb": 137.368614,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02575-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223724187.670984750.1640901264027.2.0",
+  "size_mb": 249.728114,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-02675-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229562840.1551021769.1640907102680.2.0",
+  "size_mb": 216.58836,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03051-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233374713.1497460411.1640910914553.2.0",
+  "size_mb": 112.991012,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03072-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.233785059.151396331.1640911324899.2.0",
+  "size_mb": 37.200026,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03076-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.225750006.1145417460.1640903289846.2.0",
+  "size_mb": 197.46752,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03092-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224089580.510416375.1640901629420.2.0",
+  "size_mb": 426.573544,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03093-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.221309891.214780147.1640898849731.2.0",
+  "size_mb": 301.313184,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03204-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.223511794.912129869.1640901051634.2.0",
+  "size_mb": 65.295616,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03424-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.226203835.1066086813.1640903743675.2.0",
+  "size_mb": 203.347102,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03425-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214824146.1782778822.1640892363986.2.0",
+  "size_mb": 222.821658,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03441-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.235235229.926292336.1640912775069.2.0",
+  "size_mb": 157.827832,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03486-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229990458.1884084601.1640907530298.2.0",
+  "size_mb": 106.383038,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03662-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.224384325.76181465.1640901924165.2.0",
+  "size_mb": 285.405808,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03848-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.218822092.1013272740.1640896361932.2.0",
+  "size_mb": 51.965598,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03851-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215790181.712535019.1640893330021.2.0",
+  "size_mb": 108.676028,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03875-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.232088533.646023189.1640909628373.2.0",
+  "size_mb": 134.159024,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03877-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.214332166.348617352.1640891872006.2.0",
+  "size_mb": 83.783938,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03880-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.227064606.2013650082.1640904604446.2.0",
+  "size_mb": 227.397672,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03882-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.225812218.1217552383.1640903352058.2.0",
+  "size_mb": 77.204334,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-03886-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.228316562.1813843817.1640905856402.2.0",
+  "size_mb": 533.244344,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-04124-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.230547827.2097330416.1640908087667.2.0",
+  "size_mb": 67.173472,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-04127-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.215225278.1107511746.1640892765118.2.0",
+  "size_mb": 75.074366,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-04155-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.229593800.1810209796.1640907133640.2.0",
+  "size_mb": 393.150586,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ },
+ {
+  "patient": "C3N-04162-TUMOUR",
+  "series_uid": "1.3.6.1.4.1.5962.99.1.210182465.898269191.1640887722305.2.0",
+  "size_mb": 699.751052,
+  "collection": "cptac_lscc",
+  "tissue": "Primary Tumor",
+  "label": "tumour"
+ }
+]

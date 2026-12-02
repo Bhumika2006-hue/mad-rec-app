@@ -1,0 +1,934 @@
+patient,case,collection,organ,tissue,y
+C3L-00001-NORMAL,C3L-00001,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00009-NORMAL,C3L-00009,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00083-NORMAL,C3L-00083,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00263-NORMAL,C3L-00263,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00279-NORMAL,C3L-00279,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00368-NORMAL,C3L-00368,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00444-NORMAL,C3L-00444,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00510-NORMAL,C3L-00510,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00604-NORMAL,C3L-00604,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-00973-NORMAL,C3L-00973,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-01682-NORMAL,C3L-01682,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-01683-NORMAL,C3L-01683,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-01889-NORMAL,C3L-01889,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-01890-NORMAL,C3L-01890,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02219-NORMAL,C3L-02219,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02345-NORMAL,C3L-02345,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02365-NORMAL,C3L-02365,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02513-NORMAL,C3L-02513,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02549-NORMAL,C3L-02549,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02559-NORMAL,C3L-02559,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02560-NORMAL,C3L-02560,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02601-NORMAL,C3L-02601,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02654-NORMAL,C3L-02654,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02834-NORMAL,C3L-02834,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02954-NORMAL,C3L-02954,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02957-NORMAL,C3L-02957,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02961-NORMAL,C3L-02961,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-02967-NORMAL,C3L-02967,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03462-NORMAL,C3L-03462,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03463-NORMAL,C3L-03463,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03642-NORMAL,C3L-03642,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03721-NORMAL,C3L-03721,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03726-NORMAL,C3L-03726,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03969-NORMAL,C3L-03969,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03976-NORMAL,C3L-03976,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-03985-NORMAL,C3L-03985,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-04033-NORMAL,C3L-04033,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-04365-NORMAL,C3L-04365,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3L-04757-NORMAL,C3L-04757,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00167-NORMAL,C3N-00167,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00169-NORMAL,C3N-00169,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00175-NORMAL,C3N-00175,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00203-NORMAL,C3N-00203,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00223-NORMAL,C3N-00223,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00545-NORMAL,C3N-00545,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00546-NORMAL,C3N-00546,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00549-NORMAL,C3N-00549,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00550-NORMAL,C3N-00550,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00552-NORMAL,C3N-00552,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00556-NORMAL,C3N-00556,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00559-NORMAL,C3N-00559,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00560-NORMAL,C3N-00560,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00574-NORMAL,C3N-00574,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00704-NORMAL,C3N-00704,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00737-NORMAL,C3N-00737,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-00959-NORMAL,C3N-00959,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01016-NORMAL,C3N-01016,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01024-NORMAL,C3N-01024,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01071-NORMAL,C3N-01071,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01405-NORMAL,C3N-01405,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01410-NORMAL,C3N-01410,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01413-NORMAL,C3N-01413,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01419-NORMAL,C3N-01419,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01488-NORMAL,C3N-01488,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-01489-NORMAL,C3N-01489,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02067-NORMAL,C3N-02067,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02088-NORMAL,C3N-02088,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02141-NORMAL,C3N-02141,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02142-NORMAL,C3N-02142,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02143-NORMAL,C3N-02143,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02144-NORMAL,C3N-02144,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02145-NORMAL,C3N-02145,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02146-NORMAL,C3N-02146,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02149-NORMAL,C3N-02149,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02150-NORMAL,C3N-02150,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02152-NORMAL,C3N-02152,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02155-NORMAL,C3N-02155,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02158-NORMAL,C3N-02158,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02234-NORMAL,C3N-02234,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02237-NORMAL,C3N-02237,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02242-NORMAL,C3N-02242,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02379-NORMAL,C3N-02379,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02380-NORMAL,C3N-02380,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02421-NORMAL,C3N-02421,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02424-NORMAL,C3N-02424,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02451-NORMAL,C3N-02451,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02529-NORMAL,C3N-02529,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02582-NORMAL,C3N-02582,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02587-NORMAL,C3N-02587,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02588-NORMAL,C3N-02588,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02672-NORMAL,C3N-02672,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02718-NORMAL,C3N-02718,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02728-NORMAL,C3N-02728,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02729-NORMAL,C3N-02729,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02757-NORMAL,C3N-02757,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02758-NORMAL,C3N-02758,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02764-NORMAL,C3N-02764,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02828-NORMAL,C3N-02828,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02919-NORMAL,C3N-02919,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02920-NORMAL,C3N-02920,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02922-NORMAL,C3N-02922,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02928-NORMAL,C3N-02928,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02929-NORMAL,C3N-02929,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02948-NORMAL,C3N-02948,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-02973-NORMAL,C3N-02973,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03052-NORMAL,C3N-03052,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03054-NORMAL,C3N-03054,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03073-NORMAL,C3N-03073,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03080-NORMAL,C3N-03080,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03202-NORMAL,C3N-03202,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03210-NORMAL,C3N-03210,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03225-NORMAL,C3N-03225,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03238-NORMAL,C3N-03238,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03764-NORMAL,C3N-03764,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03890-NORMAL,C3N-03890,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03911-NORMAL,C3N-03911,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-03921-NORMAL,C3N-03921,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-04157-NORMAL,C3N-04157,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-04180-NORMAL,C3N-04180,cptac_luad,LUAD,Solid Tissue Normal,normal
+C3N-04382-NORMAL,C3N-04382,cptac_luad,LUAD,Solid Tissue Normal,normal
+11LU013,11LU013,cptac_luad,LUAD,Primary Tumor,tumour
+11LU016,11LU016,cptac_luad,LUAD,Primary Tumor,tumour
+11LU022,11LU022,cptac_luad,LUAD,Primary Tumor,tumour
+11LU035,11LU035,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00001,C3L-00001,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00009,C3L-00009,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00080,C3L-00080,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00083,C3L-00083,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00093,C3L-00093,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00094,C3L-00094,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00095,C3L-00095,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00140,C3L-00140,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00144,C3L-00144,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00263,C3L-00263,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00279,C3L-00279,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00368,C3L-00368,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00412,C3L-00412,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00422,C3L-00422,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00444,C3L-00444,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00446,C3L-00446,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00510,C3L-00510,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00604,C3L-00604,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00893,C3L-00893,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00913,C3L-00913,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00973,C3L-00973,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01330,C3L-01330,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01632,C3L-01632,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01682,C3L-01682,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01683,C3L-01683,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01862,C3L-01862,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01889,C3L-01889,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01890,C3L-01890,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-01924,C3L-01924,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02129,C3L-02129,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02165,C3L-02165,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02169,C3L-02169,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02219,C3L-02219,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02345,C3L-02345,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02348,C3L-02348,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02350,C3L-02350,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02365,C3L-02365,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02508,C3L-02508,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02513,C3L-02513,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02515,C3L-02515,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02549,C3L-02549,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02559,C3L-02559,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02560,C3L-02560,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02601,C3L-02601,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02616,C3L-02616,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02643,C3L-02643,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02654,C3L-02654,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02661,C3L-02661,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02834,C3L-02834,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02893,C3L-02893,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02954,C3L-02954,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02957,C3L-02957,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02958,C3L-02958,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02961,C3L-02961,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-02967,C3L-02967,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03262,C3L-03262,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03268,C3L-03268,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03271,C3L-03271,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03462,C3L-03462,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03463,C3L-03463,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03642,C3L-03642,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03679,C3L-03679,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03717,C3L-03717,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03721,C3L-03721,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03726,C3L-03726,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03969,C3L-03969,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03976,C3L-03976,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03984,C3L-03984,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-03985,C3L-03985,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04031,C3L-04031,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04033,C3L-04033,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04037,C3L-04037,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04040,C3L-04040,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04365,C3L-04365,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04757,C3L-04757,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-04759,C3L-04759,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00167,C3N-00167,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00169,C3N-00169,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00175,C3N-00175,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00180,C3N-00180,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00199,C3N-00199,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00203,C3N-00203,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00217,C3N-00217,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00223,C3N-00223,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00293,C3N-00293,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00294,C3N-00294,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00433,C3N-00433,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00545,C3N-00545,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00546,C3N-00546,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00547,C3N-00547,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00549,C3N-00549,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00550,C3N-00550,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00551,C3N-00551,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00552,C3N-00552,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00556,C3N-00556,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00559,C3N-00559,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00560,C3N-00560,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00572,C3N-00572,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00574,C3N-00574,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00578,C3N-00578,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00579,C3N-00579,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00580,C3N-00580,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00704,C3N-00704,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00737,C3N-00737,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00738,C3N-00738,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-00959,C3N-00959,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01016,C3N-01016,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01019,C3N-01019,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01021,C3N-01021,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01022,C3N-01022,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01023,C3N-01023,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01024,C3N-01024,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01030,C3N-01030,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01071,C3N-01071,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01072,C3N-01072,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01074,C3N-01074,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01405,C3N-01405,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01408,C3N-01408,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01409,C3N-01409,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01410,C3N-01410,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01413,C3N-01413,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01414,C3N-01414,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01415,C3N-01415,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01416,C3N-01416,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01417,C3N-01417,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01419,C3N-01419,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01488,C3N-01488,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01489,C3N-01489,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01799,C3N-01799,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01823,C3N-01823,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-01842,C3N-01842,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02000,C3N-02000,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02002,C3N-02002,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02003,C3N-02003,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02067,C3N-02067,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02087,C3N-02087,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02088,C3N-02088,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02089,C3N-02089,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02090,C3N-02090,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02141,C3N-02141,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02143,C3N-02143,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02144,C3N-02144,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02145,C3N-02145,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02146,C3N-02146,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02149,C3N-02149,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02150,C3N-02150,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02152,C3N-02152,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02153,C3N-02153,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02155,C3N-02155,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02158,C3N-02158,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02192,C3N-02192,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02193,C3N-02193,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02230,C3N-02230,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02234,C3N-02234,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02237,C3N-02237,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02240,C3N-02240,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02242,C3N-02242,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02281,C3N-02281,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02282,C3N-02282,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02290,C3N-02290,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02379,C3N-02379,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02380,C3N-02380,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02421,C3N-02421,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02422,C3N-02422,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02423,C3N-02423,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02424,C3N-02424,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02433,C3N-02433,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02451,C3N-02451,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02529,C3N-02529,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02572,C3N-02572,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02582,C3N-02582,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02586,C3N-02586,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02587,C3N-02587,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02588,C3N-02588,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02672,C3N-02672,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02715,C3N-02715,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02718,C3N-02718,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02721,C3N-02721,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02728,C3N-02728,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02729,C3N-02729,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02757,C3N-02757,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02758,C3N-02758,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02764,C3N-02764,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02828,C3N-02828,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02916,C3N-02916,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02919,C3N-02919,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02920,C3N-02920,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02922,C3N-02922,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02923,C3N-02923,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02926,C3N-02926,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02928,C3N-02928,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02929,C3N-02929,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02948,C3N-02948,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02950,C3N-02950,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-02973,C3N-02973,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03038,C3N-03038,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03052,C3N-03052,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03054,C3N-03054,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03057,C3N-03057,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03063,C3N-03063,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03073,C3N-03073,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03074,C3N-03074,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03080,C3N-03080,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03202,C3N-03202,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03205,C3N-03205,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03210,C3N-03210,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03212,C3N-03212,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03222,C3N-03222,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03225,C3N-03225,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03233,C3N-03233,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03238,C3N-03238,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03420,C3N-03420,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03764,C3N-03764,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03765,C3N-03765,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03890,C3N-03890,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03911,C3N-03911,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03921,C3N-03921,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-03929,C3N-03929,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-04157,C3N-04157,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-04168,C3N-04168,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-04173,C3N-04173,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-04176,C3N-04176,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-04180,C3N-04180,cptac_luad,LUAD,Primary Tumor,tumour
+C3N-04382,C3N-04382,cptac_luad,LUAD,Primary Tumor,tumour
+C3L-00017-NORMAL,C3L-00017,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00102-NORMAL,C3L-00102,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00277-NORMAL,C3L-00277,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00589-NORMAL,C3L-00589,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00622-NORMAL,C3L-00622,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00625-NORMAL,C3L-00625,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00640-NORMAL,C3L-00640,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00819-NORMAL,C3L-00819,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00881-NORMAL,C3L-00881,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00928-NORMAL,C3L-00928,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01031-NORMAL,C3L-01031,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01032-NORMAL,C3L-01032,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01036-NORMAL,C3L-01036,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01037-NORMAL,C3L-01037,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01051-NORMAL,C3L-01051,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01052-NORMAL,C3L-01052,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01053-NORMAL,C3L-01053,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01054-NORMAL,C3L-01054,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01124-NORMAL,C3L-01124,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01158-NORMAL,C3L-01158,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01160-NORMAL,C3L-01160,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01328-NORMAL,C3L-01328,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01453-NORMAL,C3L-01453,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01598-NORMAL,C3L-01598,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01637-NORMAL,C3L-01637,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01689-NORMAL,C3L-01689,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-01703-NORMAL,C3L-01703,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02112-NORMAL,C3L-02112,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02115-NORMAL,C3L-02115,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02116-NORMAL,C3L-02116,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02463-NORMAL,C3L-02463,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02606-NORMAL,C3L-02606,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02610-NORMAL,C3L-02610,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02613-NORMAL,C3L-02613,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02809-NORMAL,C3L-02809,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-02899-NORMAL,C3L-02899,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-03123-NORMAL,C3L-03123,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-03388-NORMAL,C3L-03388,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-03394-NORMAL,C3L-03394,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-03395-NORMAL,C3L-03395,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-03743-NORMAL,C3L-03743,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-04027-NORMAL,C3L-04027,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-04072-NORMAL,C3L-04072,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-04080-NORMAL,C3L-04080,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-04475-NORMAL,C3L-04475,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-04479-NORMAL,C3L-04479,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-04495-NORMAL,C3L-04495,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00198-NORMAL,C3N-00198,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00249-NORMAL,C3N-00249,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00436-NORMAL,C3N-00436,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00512-NORMAL,C3N-00512,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00513-NORMAL,C3N-00513,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00514-NORMAL,C3N-00514,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00517-NORMAL,C3N-00517,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00518-NORMAL,C3N-00518,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-00957-NORMAL,C3N-00957,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-01011-NORMAL,C3N-01011,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-01719-NORMAL,C3N-01719,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-01997-NORMAL,C3N-01997,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-01998-NORMAL,C3N-01998,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-02010-NORMAL,C3N-02010,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-02295-NORMAL,C3N-02295,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-02585-NORMAL,C3N-02585,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-02589-NORMAL,C3N-02589,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-02768-NORMAL,C3N-02768,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-02944-NORMAL,C3N-02944,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03039-NORMAL,C3N-03039,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03069-NORMAL,C3N-03069,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03086-NORMAL,C3N-03086,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03173-NORMAL,C3N-03173,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03211-NORMAL,C3N-03211,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03440-NORMAL,C3N-03440,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03670-NORMAL,C3N-03670,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03780-NORMAL,C3N-03780,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03840-NORMAL,C3N-03840,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-03884-NORMAL,C3N-03884,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-04119-NORMAL,C3N-04119,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3N-04283-NORMAL,C3N-04283,cptac_pda,PDAC,Solid Tissue Normal,normal
+C3L-00017,C3L-00017,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00102,C3L-00102,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00189,C3L-00189,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00277,C3L-00277,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00401,C3L-00401,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00589,C3L-00589,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00598,C3L-00598,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00599,C3L-00599,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00622,C3L-00622,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00625,C3L-00625,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00640,C3L-00640,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00819,C3L-00819,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00881,C3L-00881,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00928,C3L-00928,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01031,C3L-01031,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01032,C3L-01032,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01036,C3L-01036,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01037,C3L-01037,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01051,C3L-01051,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01052,C3L-01052,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01053,C3L-01053,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01054,C3L-01054,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01124,C3L-01124,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01158,C3L-01158,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01160,C3L-01160,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01328,C3L-01328,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01453,C3L-01453,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01598,C3L-01598,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01637,C3L-01637,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01662,C3L-01662,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01687,C3L-01687,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01689,C3L-01689,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01703,C3L-01703,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-01971,C3L-01971,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02109,C3L-02109,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02112,C3L-02112,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02115,C3L-02115,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02116,C3L-02116,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02118,C3L-02118,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02463,C3L-02463,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02604,C3L-02604,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02606,C3L-02606,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02610,C3L-02610,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02613,C3L-02613,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02701,C3L-02701,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02809,C3L-02809,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02890,C3L-02890,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02897,C3L-02897,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-02899,C3L-02899,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03123,C3L-03123,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03356,C3L-03356,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03388,C3L-03388,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03394,C3L-03394,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03395,C3L-03395,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03624,C3L-03624,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03628,C3L-03628,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03630,C3L-03630,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03632,C3L-03632,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03635,C3L-03635,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03639,C3L-03639,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-03743,C3L-03743,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04027,C3L-04027,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04072,C3L-04072,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04080,C3L-04080,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04473,C3L-04473,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04475,C3L-04475,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04479,C3L-04479,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04495,C3L-04495,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04848,C3L-04848,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-04853,C3L-04853,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00198,C3N-00198,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00249,C3N-00249,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00302,C3N-00302,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00303,C3N-00303,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00436,C3N-00436,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00511,C3N-00511,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00512,C3N-00512,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00513,C3N-00513,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00514,C3N-00514,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00516,C3N-00516,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00517,C3N-00517,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00518,C3N-00518,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00709,C3N-00709,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-00957,C3N-00957,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01011,C3N-01011,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01012,C3N-01012,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01165,C3N-01165,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01166,C3N-01166,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01167,C3N-01167,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01168,C3N-01168,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01375,C3N-01375,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01380,C3N-01380,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01381,C3N-01381,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01382,C3N-01382,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01383,C3N-01383,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01388,C3N-01388,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01502,C3N-01502,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01714,C3N-01714,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01715,C3N-01715,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01716,C3N-01716,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01719,C3N-01719,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01897,C3N-01897,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01997,C3N-01997,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-01998,C3N-01998,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02010,C3N-02010,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02295,C3N-02295,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02573,C3N-02573,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02579,C3N-02579,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02585,C3N-02585,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02589,C3N-02589,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02590,C3N-02590,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02591,C3N-02591,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02592,C3N-02592,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02768,C3N-02768,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02940,C3N-02940,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02944,C3N-02944,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02971,C3N-02971,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02997,C3N-02997,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-02998,C3N-02998,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03000,C3N-03000,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03006,C3N-03006,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03007,C3N-03007,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03039,C3N-03039,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03061,C3N-03061,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03069,C3N-03069,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03086,C3N-03086,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03173,C3N-03173,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03190,C3N-03190,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03211,C3N-03211,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03426,C3N-03426,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03428,C3N-03428,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03430,C3N-03430,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03439,C3N-03439,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03440,C3N-03440,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03665,C3N-03665,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03666,C3N-03666,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03670,C3N-03670,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03754,C3N-03754,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03780,C3N-03780,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03839,C3N-03839,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03840,C3N-03840,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03853,C3N-03853,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-03884,C3N-03884,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-04119,C3N-04119,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-04126,C3N-04126,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-04282,C3N-04282,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-04283,C3N-04283,cptac_pda,PDAC,Primary Tumor,tumour
+C3N-04284,C3N-04284,cptac_pda,PDAC,Primary Tumor,tumour
+C3L-00006-NORMAL,C3L-00006,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-00361-NORMAL,C3L-00361,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-00586-NORMAL,C3L-00586,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-00601-NORMAL,C3L-00601,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-00932-NORMAL,C3L-00932,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01277-NORMAL,C3L-01277,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01282-NORMAL,C3L-01282,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01304-NORMAL,C3L-01304,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01307-NORMAL,C3L-01307,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01311-NORMAL,C3L-01311,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01631-NORMAL,C3L-01631,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01633-NORMAL,C3L-01633,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01639-NORMAL,C3L-01639,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01664-NORMAL,C3L-01664,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01864-NORMAL,C3L-01864,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-01967-NORMAL,C3L-01967,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02121-NORMAL,C3L-02121,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02216-NORMAL,C3L-02216,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02347-NORMAL,C3L-02347,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02353-NORMAL,C3L-02353,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02357-NORMAL,C3L-02357,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02408-NORMAL,C3L-02408,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02409-NORMAL,C3L-02409,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02412-NORMAL,C3L-02412,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02468-NORMAL,C3L-02468,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02557-NORMAL,C3L-02557,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-02602-NORMAL,C3L-02602,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-03264-NORMAL,C3L-03264,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00333-NORMAL,C3N-00333,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00383-NORMAL,C3N-00383,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00520-NORMAL,C3N-00520,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00858-NORMAL,C3N-00858,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00859-NORMAL,C3N-00859,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00866-NORMAL,C3N-00866,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-00872-NORMAL,C3N-00872,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01003-NORMAL,C3N-01003,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01079-NORMAL,C3N-01079,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01346-NORMAL,C3N-01346,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01525-NORMAL,C3N-01525,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01526-NORMAL,C3N-01526,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01529-NORMAL,C3N-01529,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01761-NORMAL,C3N-01761,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01765-NORMAL,C3N-01765,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01830-NORMAL,C3N-01830,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01847-NORMAL,C3N-01847,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01848-NORMAL,C3N-01848,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01874-NORMAL,C3N-01874,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01875-NORMAL,C3N-01875,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01876-NORMAL,C3N-01876,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-01880-NORMAL,C3N-01880,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-02249-NORMAL,C3N-02249,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-02253-NORMAL,C3N-02253,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-02436-NORMAL,C3N-02436,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3N-02947-NORMAL,C3N-02947,cptac_ucec,UCEC,Solid Tissue Normal,normal
+C3L-00006-TUMOUR,C3L-00006,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00090-TUMOUR,C3L-00090,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00137-TUMOUR,C3L-00137,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00139-TUMOUR,C3L-00139,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00145-TUMOUR,C3L-00145,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00161-TUMOUR,C3L-00161,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00356-TUMOUR,C3L-00356,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00361-TUMOUR,C3L-00361,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00362-TUMOUR,C3L-00362,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00413-TUMOUR,C3L-00413,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00449-TUMOUR,C3L-00449,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00586-TUMOUR,C3L-00586,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00601-TUMOUR,C3L-00601,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00605-TUMOUR,C3L-00605,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00780-TUMOUR,C3L-00780,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00781-TUMOUR,C3L-00781,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00898-TUMOUR,C3L-00898,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00905-TUMOUR,C3L-00905,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00918-TUMOUR,C3L-00918,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00946-TUMOUR,C3L-00946,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00947-TUMOUR,C3L-00947,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00963-TUMOUR,C3L-00963,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01248-TUMOUR,C3L-01248,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01256-TUMOUR,C3L-01256,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01257-TUMOUR,C3L-01257,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01275-TUMOUR,C3L-01275,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01277-TUMOUR,C3L-01277,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01307-TUMOUR,C3L-01307,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01355-TUMOUR,C3L-01355,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01599-TUMOUR,C3L-01599,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01639-TUMOUR,C3L-01639,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01672-TUMOUR,C3L-01672,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01732-TUMOUR,C3L-01732,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-01967-TUMOUR,C3L-01967,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02119-TUMOUR,C3L-02119,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02216-TUMOUR,C3L-02216,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02347-TUMOUR,C3L-02347,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02354-TUMOUR,C3L-02354,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02392-TUMOUR,C3L-02392,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02409-TUMOUR,C3L-02409,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02555-TUMOUR,C3L-02555,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02557-TUMOUR,C3L-02557,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02602-TUMOUR,C3L-02602,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02744-TUMOUR,C3L-02744,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02746-TUMOUR,C3L-02746,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02747-TUMOUR,C3L-02747,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02953-TUMOUR,C3L-02953,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-02990-TUMOUR,C3L-02990,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-03264-TUMOUR,C3L-03264,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00151-TUMOUR,C3N-00151,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00155-TUMOUR,C3N-00155,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00200-TUMOUR,C3N-00200,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00323-TUMOUR,C3N-00323,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00324-TUMOUR,C3N-00324,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00328-TUMOUR,C3N-00328,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00377-TUMOUR,C3N-00377,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00386-TUMOUR,C3N-00386,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00729-TUMOUR,C3N-00729,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00732-TUMOUR,C3N-00732,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00755-TUMOUR,C3N-00755,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00848-TUMOUR,C3N-00848,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00858-TUMOUR,C3N-00858,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00860-TUMOUR,C3N-00860,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00866-TUMOUR,C3N-00866,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00872-TUMOUR,C3N-00872,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-00880-TUMOUR,C3N-00880,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01003-TUMOUR,C3N-01003,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01007-TUMOUR,C3N-01007,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01172-TUMOUR,C3N-01172,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01211-TUMOUR,C3N-01211,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01341-TUMOUR,C3N-01341,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01344-TUMOUR,C3N-01344,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01346-TUMOUR,C3N-01346,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01510-TUMOUR,C3N-01510,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01521-TUMOUR,C3N-01521,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01525-TUMOUR,C3N-01525,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01764-TUMOUR,C3N-01764,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01765-TUMOUR,C3N-01765,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01802-TUMOUR,C3N-01802,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01847-TUMOUR,C3N-01847,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01871-TUMOUR,C3N-01871,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01873-TUMOUR,C3N-01873,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01874-TUMOUR,C3N-01874,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01875-TUMOUR,C3N-01875,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01878-TUMOUR,C3N-01878,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-01880-TUMOUR,C3N-01880,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02027-TUMOUR,C3N-02027,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02061-TUMOUR,C3N-02061,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02249-TUMOUR,C3N-02249,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02271-TUMOUR,C3N-02271,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02337-TUMOUR,C3N-02337,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02372-TUMOUR,C3N-02372,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02437-TUMOUR,C3N-02437,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02635-TUMOUR,C3N-02635,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02637-TUMOUR,C3N-02637,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02678-TUMOUR,C3N-02678,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02947-TUMOUR,C3N-02947,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02972-TUMOUR,C3N-02972,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-02978-TUMOUR,C3N-02978,cptac_ucec,UCEC,Primary Tumor,tumour
+C3N-03767-TUMOUR,C3N-03767,cptac_ucec,UCEC,Primary Tumor,tumour
+C3L-00081-NORMAL,C3L-00081,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00415-NORMAL,C3L-00415,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00445-NORMAL,C3L-00445,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00568-NORMAL,C3L-00568,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00603-NORMAL,C3L-00603,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00904-NORMAL,C3L-00904,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00923-NORMAL,C3L-00923,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00927-NORMAL,C3L-00927,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00993-NORMAL,C3L-00993,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-01000-NORMAL,C3L-01000,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-01285-NORMAL,C3L-01285,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-01455-NORMAL,C3L-01455,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-01606-NORMAL,C3L-01606,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-01663-NORMAL,C3L-01663,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-01884-NORMAL,C3L-01884,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02127-NORMAL,C3L-02127,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02130-NORMAL,C3L-02130,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02163-NORMAL,C3L-02163,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02164-NORMAL,C3L-02164,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02168-NORMAL,C3L-02168,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02349-NORMAL,C3L-02349,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02358-NORMAL,C3L-02358,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02546-NORMAL,C3L-02546,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02552-NORMAL,C3L-02552,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02619-NORMAL,C3L-02619,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02625-NORMAL,C3L-02625,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02627-NORMAL,C3L-02627,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02629-NORMAL,C3L-02629,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02648-NORMAL,C3L-02648,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02649-NORMAL,C3L-02649,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02650-NORMAL,C3L-02650,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02660-NORMAL,C3L-02660,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02665-NORMAL,C3L-02665,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02669-NORMAL,C3L-02669,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02891-NORMAL,C3L-02891,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02951-NORMAL,C3L-02951,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02963-NORMAL,C3L-02963,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02964-NORMAL,C3L-02964,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02968-NORMAL,C3L-02968,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-02969-NORMAL,C3L-02969,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-03272-NORMAL,C3L-03272,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-03961-NORMAL,C3L-03961,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-03962-NORMAL,C3L-03962,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-03963-NORMAL,C3L-03963,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-03965-NORMAL,C3L-03965,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-04013-NORMAL,C3L-04013,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-04014-NORMAL,C3L-04014,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-04071-NORMAL,C3L-04071,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-04391-NORMAL,C3L-04391,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-00221-NORMAL,C3N-00221,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-00497-NORMAL,C3N-00497,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-00555-NORMAL,C3N-00555,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01017-NORMAL,C3N-01017,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01020-NORMAL,C3N-01020,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01025-NORMAL,C3N-01025,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01028-NORMAL,C3N-01028,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01194-NORMAL,C3N-01194,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01411-NORMAL,C3N-01411,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01846-NORMAL,C3N-01846,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01892-NORMAL,C3N-01892,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-01893-NORMAL,C3N-01893,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02252-NORMAL,C3N-02252,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02285-NORMAL,C3N-02285,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02288-NORMAL,C3N-02288,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02289-NORMAL,C3N-02289,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02300-NORMAL,C3N-02300,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02339-NORMAL,C3N-02339,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02374-NORMAL,C3N-02374,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02375-NORMAL,C3N-02375,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02425-NORMAL,C3N-02425,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02426-NORMAL,C3N-02426,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02434-NORMAL,C3N-02434,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02435-NORMAL,C3N-02435,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02494-NORMAL,C3N-02494,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02523-NORMAL,C3N-02523,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02575-NORMAL,C3N-02575,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-02675-NORMAL,C3N-02675,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03051-NORMAL,C3N-03051,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03076-NORMAL,C3N-03076,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03092-NORMAL,C3N-03092,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03093-NORMAL,C3N-03093,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03204-NORMAL,C3N-03204,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03424-NORMAL,C3N-03424,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03425-NORMAL,C3N-03425,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03441-NORMAL,C3N-03441,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03486-NORMAL,C3N-03486,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03848-NORMAL,C3N-03848,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03851-NORMAL,C3N-03851,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03875-NORMAL,C3N-03875,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03877-NORMAL,C3N-03877,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03880-NORMAL,C3N-03880,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03882-NORMAL,C3N-03882,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-03886-NORMAL,C3N-03886,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-04124-NORMAL,C3N-04124,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-04127-NORMAL,C3N-04127,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-04155-NORMAL,C3N-04155,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3N-04162-NORMAL,C3N-04162,cptac_lscc,LUSC,Solid Tissue Normal,normal
+C3L-00081-TUMOUR,C3L-00081,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00415-TUMOUR,C3L-00415,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00445-TUMOUR,C3L-00445,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00568-TUMOUR,C3L-00568,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00603-TUMOUR,C3L-00603,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00904-TUMOUR,C3L-00904,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00923-TUMOUR,C3L-00923,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00927-TUMOUR,C3L-00927,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00965-TUMOUR,C3L-00965,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-00993-TUMOUR,C3L-00993,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01000-TUMOUR,C3L-01000,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01285-TUMOUR,C3L-01285,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01455-TUMOUR,C3L-01455,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01606-TUMOUR,C3L-01606,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01663-TUMOUR,C3L-01663,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01838-TUMOUR,C3L-01838,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-01884-TUMOUR,C3L-01884,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02127-TUMOUR,C3L-02127,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02130-TUMOUR,C3L-02130,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02163-TUMOUR,C3L-02163,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02164-TUMOUR,C3L-02164,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02168-TUMOUR,C3L-02168,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02170-TUMOUR,C3L-02170,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02349-TUMOUR,C3L-02349,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02358-TUMOUR,C3L-02358,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02546-TUMOUR,C3L-02546,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02552-TUMOUR,C3L-02552,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02619-TUMOUR,C3L-02619,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02625-TUMOUR,C3L-02625,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02627-TUMOUR,C3L-02627,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02629-TUMOUR,C3L-02629,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02646-TUMOUR,C3L-02646,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02648-TUMOUR,C3L-02648,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02649-TUMOUR,C3L-02649,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02650-TUMOUR,C3L-02650,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02660-TUMOUR,C3L-02660,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02665-TUMOUR,C3L-02665,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02669-TUMOUR,C3L-02669,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02891-TUMOUR,C3L-02891,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02951-TUMOUR,C3L-02951,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02963-TUMOUR,C3L-02963,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02964-TUMOUR,C3L-02964,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02968-TUMOUR,C3L-02968,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-02969-TUMOUR,C3L-02969,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-03272-TUMOUR,C3L-03272,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-03678-TUMOUR,C3L-03678,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-03961-TUMOUR,C3L-03961,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-03962-TUMOUR,C3L-03962,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-03963-TUMOUR,C3L-03963,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-03965-TUMOUR,C3L-03965,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-04013-TUMOUR,C3L-04013,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-04014-TUMOUR,C3L-04014,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-04071-TUMOUR,C3L-04071,cptac_lscc,LUSC,Primary Tumor,tumour
+C3L-04391-TUMOUR,C3L-04391,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-00211-TUMOUR,C3N-00211,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-00221-TUMOUR,C3N-00221,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-00247-TUMOUR,C3N-00247,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-00497-TUMOUR,C3N-00497,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-00555-TUMOUR,C3N-00555,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01017-TUMOUR,C3N-01017,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01020-TUMOUR,C3N-01020,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01025-TUMOUR,C3N-01025,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01028-TUMOUR,C3N-01028,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01194-TUMOUR,C3N-01194,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01411-TUMOUR,C3N-01411,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01846-TUMOUR,C3N-01846,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01892-TUMOUR,C3N-01892,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-01893-TUMOUR,C3N-01893,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02252-TUMOUR,C3N-02252,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02283-TUMOUR,C3N-02283,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02284-TUMOUR,C3N-02284,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02285-TUMOUR,C3N-02285,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02288-TUMOUR,C3N-02288,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02289-TUMOUR,C3N-02289,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02300-TUMOUR,C3N-02300,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02339-TUMOUR,C3N-02339,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02374-TUMOUR,C3N-02374,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02375-TUMOUR,C3N-02375,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02425-TUMOUR,C3N-02425,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02426-TUMOUR,C3N-02426,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02434-TUMOUR,C3N-02434,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02435-TUMOUR,C3N-02435,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02494-TUMOUR,C3N-02494,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02523-TUMOUR,C3N-02523,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02575-TUMOUR,C3N-02575,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-02675-TUMOUR,C3N-02675,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03051-TUMOUR,C3N-03051,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03072-TUMOUR,C3N-03072,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03076-TUMOUR,C3N-03076,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03092-TUMOUR,C3N-03092,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03093-TUMOUR,C3N-03093,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03204-TUMOUR,C3N-03204,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03424-TUMOUR,C3N-03424,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03425-TUMOUR,C3N-03425,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03441-TUMOUR,C3N-03441,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03486-TUMOUR,C3N-03486,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03662-TUMOUR,C3N-03662,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03848-TUMOUR,C3N-03848,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03851-TUMOUR,C3N-03851,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03875-TUMOUR,C3N-03875,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03877-TUMOUR,C3N-03877,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03880-TUMOUR,C3N-03880,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03882-TUMOUR,C3N-03882,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-03886-TUMOUR,C3N-03886,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-04124-TUMOUR,C3N-04124,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-04127-TUMOUR,C3N-04127,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-04155-TUMOUR,C3N-04155,cptac_lscc,LUSC,Primary Tumor,tumour
+C3N-04162-TUMOUR,C3N-04162,cptac_lscc,LUSC,Primary Tumor,tumour

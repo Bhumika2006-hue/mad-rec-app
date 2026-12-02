@@ -1,0 +1,114 @@
+# Curated FDA-approved biomarker-directed indications for LUAD (NSCLC), CRC, PDAC and tumour-agnostic use.
+#
+# This file is a *candidate list*. build_kg.py verifies every entry against the live openFDA drug-label
+# text (all `label_keywords` must appear in the label's Indications section). Entries that fail are
+# excluded from the engine and listed in the build report. Approval type (regular/accelerated) and the
+# indication text shown to users are taken from the label itself, never typed here.
+#
+# organ: LUAD (NSCLC) | CRC | PDAC | BRCA | PRAD | STAD | UCEC | ANY (tumour-agnostic)
+# alterations: canonical classes understood by therapy/normalize.py
+# requires: extra alteration classes that must ALSO be present; excludes: classes that make it not indicated
+# assay: assay families that count as wet-lab confirmation for this biomarker
+
+- {id: osimertinib_egfr_common, brand: TAGRISSO, drug: osimertinib, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [egfr, exon 19, l858r], assay: [NGS_DNA, PCR]}
+- {id: osimertinib_t790m, brand: TAGRISSO, drug: osimertinib, organ: LUAD, alterations: [EGFR_T790M], label_keywords: [t790m], assay: [NGS_DNA, PCR]}
+- {id: erlotinib_egfr, brand: TARCEVA, drug: erlotinib, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [egfr, exon 19, l858r], assay: [NGS_DNA, PCR]}
+- {id: gefitinib_egfr, brand: IRESSA, drug: gefitinib, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [egfr, exon 19, l858r], assay: [NGS_DNA, PCR]}
+- {id: afatinib_egfr, brand: GILOTRIF, drug: afatinib, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [egfr, non-resistant], assay: [NGS_DNA, PCR]}
+- {id: dacomitinib_egfr, brand: VIZIMPRO, drug: dacomitinib, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [egfr, exon 19, l858r], assay: [NGS_DNA, PCR]}
+- {id: amivantamab_ex20ins, brand: RYBREVANT, drug: amivantamab-vmjw, organ: LUAD, alterations: [EGFR_ex20ins], label_keywords: [exon 20 insertion], assay: [NGS_DNA]}
+- {id: amivantamab_lazertinib, brand: RYBREVANT, drug: "amivantamab-vmjw + lazertinib", organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [lazertinib, exon 19, l858r], assay: [NGS_DNA, PCR]}
+- {id: lazertinib_egfr, brand: LAZCLUZE, drug: lazertinib, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R], label_keywords: [amivantamab, exon 19, l858r], assay: [NGS_DNA, PCR]}
+- {id: sunvozertinib_ex20ins, brand: ZEGFROVY, drug: sunvozertinib, organ: LUAD, alterations: [EGFR_ex20ins], label_keywords: [exon 20 insertion], assay: [NGS_DNA]}
+- {id: datopotamab_egfr, brand: DATROWAY, drug: datopotamab deruxtecan-dlnk, organ: LUAD, alterations: [EGFR_ex19del, EGFR_L858R, EGFR_T790M, EGFR_ex20ins], label_keywords: [egfr, non-small cell], assay: [NGS_DNA, PCR]}
+
+- {id: alectinib_alk, brand: ALECENSA, drug: alectinib, organ: LUAD, alterations: [ALK_fusion], label_keywords: [alk], assay: [NGS_RNA, NGS_DNA, FISH, IHC]}
+- {id: brigatinib_alk, brand: ALUNBRIG, drug: brigatinib, organ: LUAD, alterations: [ALK_fusion], label_keywords: [alk], assay: [NGS_RNA, NGS_DNA, FISH, IHC]}
+- {id: lorlatinib_alk, brand: LORBRENA, drug: lorlatinib, organ: LUAD, alterations: [ALK_fusion], label_keywords: [alk], assay: [NGS_RNA, NGS_DNA, FISH, IHC]}
+- {id: ceritinib_alk, brand: ZYKADIA, drug: ceritinib, organ: LUAD, alterations: [ALK_fusion], label_keywords: [alk], assay: [NGS_RNA, NGS_DNA, FISH, IHC]}
+- {id: crizotinib_alk, brand: XALKORI, drug: crizotinib, organ: LUAD, alterations: [ALK_fusion], label_keywords: [alk, non-small cell], assay: [NGS_RNA, NGS_DNA, FISH, IHC]}
+- {id: crizotinib_ros1, brand: XALKORI, drug: crizotinib, organ: LUAD, alterations: [ROS1_fusion], label_keywords: [ros1, non-small cell], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: ensartinib_alk, brand: ENSACOVE, drug: ensartinib, organ: LUAD, alterations: [ALK_fusion], label_keywords: [alk], assay: [NGS_RNA, NGS_DNA, FISH, IHC]}
+
+- {id: entrectinib_ros1, brand: ROZLYTREK, drug: entrectinib, organ: LUAD, alterations: [ROS1_fusion], label_keywords: [ros1], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: repotrectinib_ros1, brand: AUGTYRO, drug: repotrectinib, organ: LUAD, alterations: [ROS1_fusion], label_keywords: [ros1], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: taletrectinib_ros1, brand: IBTROZI, drug: taletrectinib, organ: LUAD, alterations: [ROS1_fusion], label_keywords: [ros1], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: zidesamtinib_ros1, brand: JIDEYTRO, drug: zidesamtinib, organ: LUAD, alterations: [ROS1_fusion], label_keywords: [ros1], assay: [NGS_RNA, NGS_DNA, FISH],
+   fda_url: "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-zidesamtinib-ros1-positive-non-small-cell-lung-cancer"}
+
+- {id: dabrafenib_trametinib_nsclc, brand: TAFINLAR, drug: "dabrafenib + trametinib", organ: LUAD, alterations: [BRAF_V600E], label_keywords: [braf v600e, non-small cell], assay: [NGS_DNA, PCR]}
+- {id: encorafenib_binimetinib_nsclc, brand: BRAFTOVI, drug: "encorafenib + binimetinib", organ: LUAD, alterations: [BRAF_V600E], label_keywords: [braf v600e, non-small cell], assay: [NGS_DNA, PCR]}
+- {id: capmatinib_met, brand: TABRECTA, drug: capmatinib, organ: LUAD, alterations: [MET_ex14skip], label_keywords: [exon 14], assay: [NGS_RNA, NGS_DNA]}
+- {id: tepotinib_met, brand: TEPMETKO, drug: tepotinib, organ: LUAD, alterations: [MET_ex14skip], label_keywords: [exon 14], assay: [NGS_RNA, NGS_DNA]}
+- {id: selpercatinib_ret_nsclc, brand: RETEVMO, drug: selpercatinib, organ: LUAD, alterations: [RET_fusion], label_keywords: [ret fusion, non-small cell], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: pralsetinib_ret, brand: GAVRETO, drug: pralsetinib, organ: LUAD, alterations: [RET_fusion], label_keywords: [ret fusion], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: sotorasib_kras_nsclc, brand: LUMAKRAS, drug: sotorasib, organ: LUAD, alterations: [KRAS_G12C], label_keywords: [kras g12c, non-small cell], assay: [NGS_DNA, PCR]}
+- {id: adagrasib_kras_nsclc, brand: KRAZATI, drug: adagrasib, organ: LUAD, alterations: [KRAS_G12C], label_keywords: [kras g12c, non-small cell], assay: [NGS_DNA, PCR]}
+- {id: trastuzumab_deruxtecan_her2mut, brand: ENHERTU, drug: trastuzumab deruxtecan, organ: LUAD, alterations: [ERBB2_mutation], label_keywords: [her2, non-small cell], assay: [NGS_DNA, PCR]}
+- {id: zongertinib_her2, brand: HERNEXEOS, drug: zongertinib, organ: LUAD, alterations: [ERBB2_mutation], label_keywords: [her2, non-small cell], assay: [NGS_DNA]}
+- {id: telisotuzumab_cmet, brand: EMRELIS, drug: telisotuzumab vedotin, organ: LUAD, alterations: [MET_overexpression], label_keywords: [c-met, non-small cell], assay: [IHC]}
+- {id: zenocutuzumab_nrg1_nsclc, brand: BIZENGRI, drug: zenocutuzumab-zbco, organ: LUAD, alterations: [NRG1_fusion], label_keywords: [nrg1, non-small cell], assay: [NGS_RNA]}
+
+- {id: cetuximab_ras_wt, brand: ERBITUX, drug: cetuximab, organ: CRC, alterations: [RAS_WT], label_keywords: [colorectal, ras], assay: [NGS_DNA, PCR], excludes: [KRAS_mutant_codon, NRAS_mutant_codon]}
+- {id: panitumumab_ras_wt, brand: VECTIBIX, drug: panitumumab, organ: CRC, alterations: [RAS_WT], label_keywords: [colorectal, wild-type, ras], assay: [NGS_DNA, PCR], excludes: [KRAS_mutant_codon, NRAS_mutant_codon]}
+- {id: encorafenib_cetuximab_crc, brand: BRAFTOVI, drug: "encorafenib + cetuximab (+/- mFOLFOX6)", organ: CRC, alterations: [BRAF_V600E], label_keywords: [braf v600e, colorectal], assay: [NGS_DNA, PCR]}
+- {id: sotorasib_panitumumab_crc, brand: LUMAKRAS, drug: "sotorasib + panitumumab", organ: CRC, alterations: [KRAS_G12C], label_keywords: [kras g12c, colorectal], assay: [NGS_DNA, PCR]}
+# WITHDRAWN: FDA removed the KRAS G12C CRC accelerated approval for adagrasib + cetuximab in Sep 2026 (KRYSTAL-10).
+# Kept here so the label verifier keeps excluding it; see tests/test_therapy.py::test_withdrawn_adagrasib_cetuximab_crc.
+- {id: adagrasib_cetuximab_crc, brand: KRAZATI, drug: "adagrasib + cetuximab", organ: CRC, alterations: [KRAS_G12C], label_keywords: [kras g12c, colorectal], assay: [NGS_DNA, PCR]}
+- {id: tucatinib_trastuzumab_crc, brand: TUKYSA, drug: "tucatinib + trastuzumab", organ: CRC, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [colorectal, her2], assay: [IHC, FISH, NGS_DNA], requires: [RAS_WT]}
+- {id: nivolumab_ipilimumab_crc, brand: OPDIVO, drug: "nivolumab + ipilimumab", organ: CRC, alterations: [MSI_H, dMMR], label_keywords: [colorectal, msi-h], assay: [IHC, MSI_PCR, NGS_DNA]}
+
+- {id: olaparib_gbrca_pdac, brand: LYNPARZA, drug: olaparib, organ: PDAC, alterations: [BRCA_germline], label_keywords: [pancreatic, brca], assay: [NGS_DNA, GERMLINE]}
+- {id: zenocutuzumab_nrg1_pdac, brand: BIZENGRI, drug: zenocutuzumab-zbco, organ: PDAC, alterations: [NRG1_fusion], label_keywords: [nrg1, pancreatic], assay: [NGS_RNA]}
+
+- {id: pembrolizumab_msi, brand: KEYTRUDA, drug: pembrolizumab, organ: ANY, alterations: [MSI_H, dMMR], label_keywords: [msi-h, mismatch repair deficient, solid tumors], assay: [IHC, MSI_PCR, NGS_DNA]}
+- {id: dostarlimab_dmmr, brand: JEMPERLI, drug: dostarlimab-gxly, organ: ANY, alterations: [dMMR], label_keywords: [dmmr, solid tumors], assay: [IHC, MSI_PCR, NGS_DNA]}
+- {id: dabrafenib_trametinib_solid, brand: TAFINLAR, drug: "dabrafenib + trametinib", organ: ANY, alterations: [BRAF_V600E], label_keywords: [braf v600e, solid tumors], assay: [NGS_DNA, PCR]}
+- {id: larotrectinib_ntrk, brand: VITRAKVI, drug: larotrectinib, organ: ANY, alterations: [NTRK_fusion], label_keywords: [ntrk], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: entrectinib_ntrk, brand: ROZLYTREK, drug: entrectinib, organ: ANY, alterations: [NTRK_fusion], label_keywords: [ntrk, solid tumors], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: repotrectinib_ntrk, brand: AUGTYRO, drug: repotrectinib, organ: ANY, alterations: [NTRK_fusion], label_keywords: [ntrk, solid tumors], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: selpercatinib_ret_solid, brand: RETEVMO, drug: selpercatinib, organ: ANY, alterations: [RET_fusion], label_keywords: [ret fusion, solid tumors], assay: [NGS_RNA, NGS_DNA, FISH]}
+- {id: trastuzumab_deruxtecan_her2_ihc3, brand: ENHERTU, drug: trastuzumab deruxtecan, organ: ANY, alterations: [HER2_IHC3plus], label_keywords: [ihc 3+, solid tumors], assay: [IHC]}
+
+# ---- breast carcinoma (HER2, hormone-receptor, PIK3CA/AKT1/PTEN, ESR1, germline BRCA, triple-negative)
+- {id: trastuzumab_her2_breast, brand: HERCEPTIN, drug: trastuzumab, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: pertuzumab_her2_breast, brand: PERJETA, drug: pertuzumab, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2-positive, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: tdm1_her2_breast, brand: KADCYLA, drug: ado-trastuzumab emtansine, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2-positive, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: enhertu_her2_breast, brand: ENHERTU, drug: trastuzumab deruxtecan, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus, HER2_low], label_keywords: [breast cancer, her2-low], assay: [IHC, FISH, NGS_DNA]}
+- {id: tucatinib_her2_breast, brand: TUKYSA, drug: "tucatinib + trastuzumab + capecitabine", organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2-positive, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: neratinib_her2_breast, brand: NERLYNX, drug: neratinib, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2-positive, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: lapatinib_her2_breast, brand: TYKERB, drug: lapatinib, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: margetuximab_her2_breast, brand: MARGENZA, drug: margetuximab-cmkb, organ: BRCA, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2-positive, breast cancer], assay: [IHC, FISH, NGS_DNA]}
+- {id: sacituzumab_tnbc, brand: TRODELVY, drug: sacituzumab govitecan-hziy, organ: BRCA, alterations: [TNBC], label_keywords: [triple-negative breast cancer], assay: [IHC, FISH]}
+- {id: pembrolizumab_tnbc, brand: KEYTRUDA, drug: "pembrolizumab + chemotherapy", organ: BRCA, alterations: [TNBC], label_keywords: [triple-negative breast cancer], assay: [IHC, FISH]}
+- {id: palbociclib_hr_breast, brand: IBRANCE, drug: palbociclib, organ: BRCA, alterations: [HR_positive], requires: [HER2_negative], label_keywords: [hr-positive, her2-negative, breast cancer], assay: [IHC, FISH]}
+- {id: ribociclib_hr_breast, brand: KISQALI, drug: ribociclib, organ: BRCA, alterations: [HR_positive], requires: [HER2_negative], label_keywords: [hr-positive, her2-negative, breast cancer], assay: [IHC, FISH]}
+- {id: abemaciclib_hr_breast, brand: VERZENIO, drug: abemaciclib, organ: BRCA, alterations: [HR_positive], requires: [HER2_negative], label_keywords: [hr-positive, her2-negative, breast cancer], assay: [IHC, FISH]}
+- {id: alpelisib_pik3ca_breast, brand: PIQRAY, drug: "alpelisib + fulvestrant", organ: BRCA, alterations: [PIK3CA_mutation], requires: [HR_positive, HER2_negative], label_keywords: [pik3ca, breast cancer], assay: [NGS_DNA, PCR]}
+- {id: capivasertib_breast, brand: TRUQAP, drug: "capivasertib + fulvestrant", organ: BRCA, alterations: [PIK3CA_mutation, AKT1_E17K, PTEN_alteration], requires: [HR_positive, HER2_negative], label_keywords: [pik3ca, akt1, pten, breast cancer], assay: [NGS_DNA, PCR]}
+- {id: inavolisib_breast, brand: ITOVEBI, drug: "inavolisib + palbociclib + fulvestrant", organ: BRCA, alterations: [PIK3CA_mutation], requires: [HR_positive, HER2_negative], label_keywords: [pik3ca, breast cancer], assay: [NGS_DNA, PCR]}
+- {id: elacestrant_esr1_breast, brand: ORSERDU, drug: elacestrant, organ: BRCA, alterations: [ESR1_mutation], requires: [HR_positive, HER2_negative], label_keywords: [esr1, breast cancer], assay: [NGS_DNA, PCR]}
+- {id: olaparib_gbrca_breast, brand: LYNPARZA, drug: olaparib, organ: BRCA, alterations: [BRCA_germline], requires: [HER2_negative], label_keywords: [germline brca, breast cancer], assay: [NGS_DNA, GERMLINE]}
+- {id: talazoparib_gbrca_breast, brand: TALZENNA, drug: talazoparib, organ: BRCA, alterations: [BRCA_germline], requires: [HER2_negative], label_keywords: [brca, breast cancer], assay: [NGS_DNA, GERMLINE]}
+
+# ---- prostate adenocarcinoma (HRR / BRCA, PSMA)
+- {id: olaparib_brca_mcrpc, brand: LYNPARZA, drug: olaparib, organ: PRAD, alterations: [BRCA_alteration, HRR_alteration], label_keywords: [prostate cancer, brca], assay: [NGS_DNA, GERMLINE]}
+- {id: rucaparib_brca_mcrpc, brand: RUBRACA, drug: rucaparib, organ: PRAD, alterations: [BRCA_alteration], label_keywords: [prostate cancer, brca], assay: [NGS_DNA, GERMLINE]}
+- {id: talazoparib_hrr_mcrpc, brand: TALZENNA, drug: "talazoparib + enzalutamide", organ: PRAD, alterations: [HRR_alteration, BRCA_alteration], label_keywords: [prostate cancer, hrr], assay: [NGS_DNA, GERMLINE]}
+- {id: niraparib_abiraterone_mcrpc, brand: AKEEGA, drug: "niraparib + abiraterone acetate", organ: PRAD, alterations: [BRCA_alteration], label_keywords: [prostate cancer, brca], assay: [NGS_DNA, GERMLINE]}
+- {id: lutetium_psma_mcrpc, brand: PLUVICTO, drug: lutetium Lu 177 vipivotide tetraxetan, organ: PRAD, alterations: [PSMA_positive], label_keywords: [psma-positive, prostate cancer], assay: [PSMA_PET]}
+
+# ---- gastric / gastro-oesophageal junction adenocarcinoma
+- {id: trastuzumab_her2_gastric, brand: HERCEPTIN, drug: trastuzumab, organ: STAD, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2, gastric], assay: [IHC, FISH, NGS_DNA]}
+- {id: pembrolizumab_her2_gastric, brand: KEYTRUDA, drug: "pembrolizumab + trastuzumab + chemotherapy", organ: STAD, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [her2-positive, gastric], assay: [IHC, FISH, NGS_DNA]}
+- {id: enhertu_her2_gastric, brand: ENHERTU, drug: trastuzumab deruxtecan, organ: STAD, alterations: [ERBB2_amplification, HER2_IHC3plus], label_keywords: [gastric, her2-positive], assay: [IHC, FISH, NGS_DNA]}
+- {id: zolbetuximab_cldn18, brand: VYLOY, drug: zolbetuximab-clzb, organ: STAD, alterations: [CLDN18_2_positive], requires: [HER2_negative], label_keywords: [claudin, 18.2 positive, gastric], assay: [IHC]}
+
+# ---- endometrial carcinoma (mismatch-repair deficiency)
+- {id: dostarlimab_dmmr_endometrial, brand: JEMPERLI, drug: dostarlimab-gxly, organ: UCEC, alterations: [dMMR, MSI_H], label_keywords: [endometrial cancer, dmmr], assay: [IHC, MSI_PCR, NGS_DNA]}
+- {id: durvalumab_dmmr_endometrial, brand: IMFINZI, drug: "durvalumab + carboplatin + paclitaxel", organ: UCEC, alterations: [dMMR, MSI_H], label_keywords: [endometrial cancer, dmmr], assay: [IHC, MSI_PCR, NGS_DNA]}
+- {id: pembrolizumab_msi_endometrial, brand: KEYTRUDA, drug: pembrolizumab, organ: UCEC, alterations: [MSI_H, dMMR], label_keywords: [endometrial carcinoma, msi-h], assay: [IHC, MSI_PCR, NGS_DNA]}
+
+# ---- tumour-agnostic: tissue tumour mutational burden
+- {id: pembrolizumab_tmb_high, brand: KEYTRUDA, drug: pembrolizumab, organ: ANY, alterations: [TMB_high], label_keywords: [tumor mutational burden-high, solid tumors], assay: [NGS_DNA]}
